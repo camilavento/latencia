@@ -1,5 +1,16 @@
 [
   {
+    "id": "2026-10-20",
+    "fecha": "2026-10-20",
+    "titulo": "Conformación del grupo",
+    "bloques": [
+      {
+        "tipo": "texto",
+        "contenido": "Se conforma el grupo de trabajo."
+      }
+    ]
+  },
+  {
     "id": "2026-10-22",
     "fecha": "2026-10-22",
     "titulo": "Encargo y salida de campo",
@@ -136,7 +147,7 @@
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Montaje del papelógrafo con las fotos impresas de la visita.\n\nObservaciones: destacan el rojo, el azul y el amarillo, con algo de verde. En el techo hay un gran sistema de cables. Multicultura."
+        "contenido": "Entrega de la lámina (papelógrafo) con la recopilación de conceptos, imágenes e información del matadero, armada con las fotos impresas de la visita.\n\nObservaciones: destacan el rojo, el azul y el amarillo, con algo de verde. En el techo hay un gran sistema de cables. Multicultura."
       },
       {
         "tipo": "imagen",
@@ -176,7 +187,7 @@
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Presentación de los prototipos individuales.\n\nPrototipo 1: conceptos de fuerza y masculinidad, representados por un servomotor que sostiene el peso de un hueso. Funciona con una LDR: el cambio de luz cambia el ángulo del servo. De sistema y masculinidad salen conceptos como equilibrio, ángulo, levantar y fuerza."
+        "contenido": "Presentación de los prototipos individuales para definir qué se va a hacer. Se concluye que el proyecto final debe tener movimiento, sin definir todavía de qué tipo. También se hacen bocetos de movimiento.\n\nPrototipo 1: conceptos de fuerza y masculinidad, representados por un servomotor que sostiene el peso de un hueso. Funciona con una LDR: el cambio de luz cambia el ángulo del servo. De sistema y masculinidad salen conceptos como equilibrio, ángulo, levantar y fuerza."
       },
       {
         "tipo": "imagen",
@@ -198,33 +209,55 @@
         "ancho": 1200,
         "alto": 1600,
         "alt": "Prototipo pequeño de telas rojas colgado de un alambre",
-        "leyenda": "Otro de los prototipos entregados ese día. Quedó como referencia inicial para el trabajo."
+        "leyenda": "Prototipo en miniatura. Se concluye que es el que mejor representa lo que se quiere hacer y queda como referencia inicial para el trabajo."
       },
       {
         "tipo": "texto",
-        "contenido": "En la reunión de la noche se decide trabajar con biomaterial y una estructura más orgánica, centrada en el movimiento, que es lo común a todos los prototipos.\n\nPendientes para la clase siguiente: referentes y bibliografía, biomateriales, prototipado y croquis."
+        "contenido": "Se conversa sobre el interés del grupo por el biomaterial, que más adelante se descarta, y sobre una estructura más orgánica, centrada en el movimiento, que es lo común a todos los prototipos.\n\nPendientes para la clase siguiente: investigación de referentes y bibliografía, biomateriales, prototipado y croquis."
       }
     ]
   },
   {
     "id": "2026-11-05",
     "fecha": "2026-11-05",
-    "titulo": "Muestras de biomaterial",
+    "titulo": "Muestras de biomaterial, luz y sonido",
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Se llevan a clase las tres primeras muestras de biomaterial para la revisión."
+        "contenido": "Se llevan a clase las tres primeras muestras de biomaterial para la revisión y se hacen algunos bocetos. Ese mismo día se lleva un prototipo de luz y sonido en conjunto."
+      }
+    ]
+  },
+  {
+    "id": "2026-11-09",
+    "fecha": "2026-11-09",
+    "titulo": "Luces y sonido funcionando",
+    "bloques": [
+      {
+        "tipo": "texto",
+        "contenido": "Se entrega un avance tecnológico: las luces ya funcionan junto con el sonido."
+      }
+    ]
+  },
+  {
+    "id": "2026-11-10",
+    "fecha": "2026-11-10",
+    "titulo": "Látex y costura",
+    "bloques": [
+      {
+        "tipo": "texto",
+        "contenido": "Se entrega un prototipo de látex y se practican diversas técnicas de cosido en látex.\n\nSe decide no trabajar con biomaterial y enfocarse en el látex y en distintos tipos de costura sobre diversas telas.\n\nSe piensa cómo implementar el movimiento: la pieza debe latir. La forma se imagina como una especie de esfera y se toma como guía el corazón, pero durante la clase se decide que lo más probable es una forma más orgánica y distinta a la de un corazón."
       }
     ]
   },
   {
     "id": "2026-11-12",
     "fecha": "2026-11-12",
-    "titulo": "Croquis, telas y pruebas de piel",
+    "titulo": "Ideas de movimiento, croquis y pruebas de piel",
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Trabajo en clase con telas, hilo rojo y látex. El sensor de proximidad ya está comprado.\n\nEncargo: infograma y flujograma en un pliego."
+        "contenido": "Ideas para el movimiento: una bomba de aire con válvulas y un sistema tipo acordeón. Se hacen más bocetos y se llega al boceto que hoy guía cómo se quiere que se vea la pieza.\n\nTrabajo en clase con telas, hilo rojo y látex. El sensor de proximidad ya está comprado.\n\nReferente entregado por los profesores: Janelle Choi.\n\nEncargo: infograma y flujograma en un pliego."
       },
       {
         "tipo": "galeria",
@@ -320,11 +353,11 @@
   {
     "id": "2026-11-16",
     "fecha": "2026-11-16",
-    "titulo": "Infograma y estructura de alambre",
+    "titulo": "Flujograma y estructura de alambre",
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Se imprime el infograma en un pliego. En esta etapa el proyecto se llama Visceral.\n\nPara esta fecha se pide que cada parte funcione por separado: telas y mezclas, movimiento, luces y audio."
+        "contenido": "Se entrega el flujograma de funcionamiento, impreso en un pliego. En esta etapa el proyecto se llama Visceral. Los profesores señalan que faltan detalles sobre el qué, el por qué y el cómo: el proyecto va bien encaminado, pero atrasado.\n\nPara esta fecha se pide que cada parte funcione por separado: telas y mezclas, movimiento, luces y audio.\n\nEse mismo día se decide hacer una estructura con alambre reutilizado, de unos 6 a 8 mm de grosor. Con soldadura y dobleces se arma la primera base, una especie de óvalo en tres dimensiones."
       },
       {
         "tipo": "imagen",
@@ -371,13 +404,24 @@
     ]
   },
   {
+    "id": "2026-11-17",
+    "fecha": "2026-11-17",
+    "titulo": "Referente de biomaterial",
+    "bloques": [
+      {
+        "tipo": "texto",
+        "contenido": "Se comparte como referente un biomaterial visto en Instagram, parecido a piedras pequeñas con líquido encima. Finalmente no se usa en el proyecto."
+      }
+    ]
+  },
+  {
     "id": "2026-11-18",
     "fecha": "2026-11-18",
     "titulo": "Compra de telas",
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Se compran dos telas, 2 metros en total."
+        "contenido": "Se compran dos telas, 2 metros en total: una roja, tipo satín, y una beige, de panties."
       },
       {
         "tipo": "imagen",
@@ -395,7 +439,7 @@
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Jornada de armado: se compra alambre y se da forma a la estructura. Primera prueba de cubierta con tela."
+        "contenido": "Jornada de trabajo directo en el prototipo: se compra alambre y se da forma a la estructura. Primera prueba de cubierta con tela.\n\nPruebas con el satín: se quema y se le aplica calor para ver cómo reacciona."
       },
       {
         "tipo": "galeria",
@@ -439,8 +483,12 @@
   {
     "id": "2026-11-22",
     "fecha": "2026-11-22",
-    "titulo": "Tablero de referencias y lámina",
+    "titulo": "Primera presentación y láminas",
     "bloques": [
+      {
+        "tipo": "texto",
+        "contenido": "Se muestra el primer prototipo de presentación, con el primer nombre elegido para el proyecto: MOORD.\n\nSe presentan cuatro láminas en formato tabloide, que son la ficha del proyecto. También son un prototipo: quedan sin terminar, porque para completarlas falta avanzar más en el proyecto."
+      },
       {
         "tipo": "enlace",
         "url": "https://pin.it/46bKMcIbZ",
@@ -448,7 +496,7 @@
       },
       {
         "tipo": "texto",
-        "contenido": "Lámina del proyecto. Los espacios del prototipo físico quedan vacíos mientras se termina."
+        "contenido": "Los espacios del prototipo físico quedan vacíos mientras se termina."
       },
       {
         "tipo": "imagen",
@@ -461,13 +509,35 @@
     ]
   },
   {
-    "id": "2026-11-27",
-    "fecha": "2026-11-27",
-    "titulo": "Estructura cubierta",
+    "id": "2026-11-24",
+    "fecha": "2026-11-24",
+    "titulo": "Más telas y alambre",
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "En el bolsillo de tela donde van las luces LED se ponen tres capas de algodón plano."
+        "contenido": "Compra de telas. Desde este día se agrega más alambre a la estructura, un poco más delgado, y se trabaja en las telas que se van a sumar al prototipo."
+      }
+    ]
+  },
+  {
+    "id": "2026-11-26",
+    "fecha": "2026-11-26",
+    "titulo": "Segunda versión de las láminas",
+    "bloques": [
+      {
+        "tipo": "texto",
+        "contenido": "Se presenta otro prototipo de las cuatro láminas en formato tabloide, todavía con el nombre MOORD.\n\nSe avanza con la estructura y se terminan algunas telas más."
+      }
+    ]
+  },
+  {
+    "id": "2026-11-27",
+    "fecha": "2026-11-27",
+    "titulo": "Relleno y cubierta",
+    "bloques": [
+      {
+        "tipo": "texto",
+        "contenido": "Se empieza a poner el relleno de algodón, que se sostiene con un recubrimiento de tela de panties, cosido a la estructura. En el bolsillo de tela donde van las luces LED se ponen tres capas de algodón plano.\n\nCon alambre se arman los espacios para ubicar los servomotores, que en un principio son tres."
       },
       {
         "tipo": "video",
@@ -512,7 +582,7 @@
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Presentación en clase. El proyecto pasa a llamarse LATENCIA.\n\nQué: es una instalación artística e interactiva que presenta una máquina que intenta imitar a un organismo. Mediante luces, sonidos y movimientos, reacciona ante la presencia de las personas, simulando comportamientos que asociamos con la vida.\n\nPor qué: la obra busca cuestionar los límites entre lo orgánico y lo artificial, explorando cómo la tecnología puede imitar características de la vida y generar una percepción de ella."
+        "contenido": "Presentación en clase de un PPT más avanzado, todavía con el nombre MOORD. Los profesores comentan que el nombre ha cambiado varias veces y aún no está del todo definido.\n\nEse mismo día se avanza con el prototipo: se agregan las luces y se comprueba que funcione toda la parte electrónica. También se avanza en las láminas.\n\nAl terminar la clase se decide el nombre LATENCIA.\n\nQué: es una instalación artística e interactiva que presenta una máquina que intenta imitar a un organismo. Mediante luces, sonidos y movimientos, reacciona ante la presencia de las personas, simulando comportamientos que asociamos con la vida.\n\nPor qué: la obra busca cuestionar los límites entre lo orgánico y lo artificial, explorando cómo la tecnología puede imitar características de la vida y generar una percepción de ella."
       },
       {
         "tipo": "imagen",
@@ -594,13 +664,24 @@
     ]
   },
   {
+    "id": "2026-12-01",
+    "fecha": "2026-12-01",
+    "titulo": "Telas y primera colgada",
+    "bloques": [
+      {
+        "tipo": "texto",
+        "contenido": "Jornada de avance: se ubican varias telas sobre la estructura y se cosen algunas que faltaban. La pieza se cuelga en el lugar elegido y queda colgada."
+      }
+    ]
+  },
+  {
     "id": "2026-12-02",
     "fecha": "2026-12-02",
     "titulo": "Telas sobre la estructura",
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Compra de tela elástica y vellón. Jornada de armado de las telas sobre la estructura y primeras fotos de la pieza colgada."
+        "contenido": "Revisión de la pieza: se prueba con más telas y se empiezan a coser algunas. Compra de tela elástica y de vellón rojo, para ver cómo queda.\n\nSe informa que la pieza no puede quedar en el lugar donde se colgó el día anterior."
       },
       {
         "tipo": "galeria",
@@ -646,7 +727,7 @@
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Presentación en clase y comentarios de los profesores."
+        "contenido": "Presentación en clase de un PPT mucho más avanzado, que les gusta mucho a los profesores. Los profesores dan recomendaciones para ajustar algunos puntos.\n\nSe decide cambiar el orden de las telas, que se veían desordenadas, para darles intención: se retiran todas las que estaban puestas y se vuelven a ubicar después de comprar más telas, en especial de panties, por el efecto que crean.\n\nSe redistribuyen las tareas para avanzar más rápido en el tiempo que queda."
       },
       {
         "tipo": "galeria",
@@ -690,7 +771,7 @@
       },
       {
         "tipo": "texto",
-        "contenido": "Cambios en la pieza: cortar el fierro saliente; ubicar todos los servos en una parte y ponerles hilo; poner malla de piel en la abertura y hacerla evidente; pintar el interior; quemar las terminaciones de la tela y el satín; elegir el sector de cada tela; hacer tubos de lana; comprar cables gruesos; agregar profundidad a las telas con pintura.\n\nVideo: grotesco, carnicería, incómodo, ruidos fuertes, imágenes distorsionadas, gente caminando, sangre, trauma. Para la salida al matadero: foto del techo y ángulos diversos.\n\nEn el matadero solo un puesto permitió grabar."
+        "contenido": "Cambios en la pieza: cortar el fierro saliente; ubicar todos los servos en una parte y ponerles hilo; poner malla de piel en la abertura y hacerla evidente; pintar el interior; quemar las terminaciones de la tela y el satín; elegir el sector de cada tela; hacer tubos de lana; comprar cables gruesos; agregar profundidad a las telas con pintura.\n\nVideo: grotesco, carnicería, incómodo, ruidos fuertes, imágenes distorsionadas, gente caminando, sangre, trauma. Para la salida al matadero: foto del techo y ángulos diversos.\n\nEn el matadero solo un puesto permitió grabar.\n\nSe entregan los prototipos de video. Se decide no usarlos, porque no representan la visión artística del proyecto."
       },
       {
         "tipo": "video",
@@ -715,11 +796,11 @@
   {
     "id": "2026-12-04",
     "fecha": "2026-12-04",
-    "titulo": "Prueba de pintura",
+    "titulo": "Pintura del interior",
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Prueba de pintura sobre la tela. El circuito se retira antes de pintar."
+        "contenido": "Se avanza con la parte tecnológica del prototipo. El circuito se retira antes de pintar.\n\nSe pinta el interior de la pieza con acrílico en tonos rojos, cafés y burdeos, con algo de amarillo. La idea es mostrar hematomas y óxido, a partir de imágenes de referencia."
       },
       {
         "tipo": "video",
@@ -728,7 +809,7 @@
         "ancho": 848,
         "alto": 474,
         "alt": "Video: tela pintada sobre la estructura",
-        "leyenda": "Prueba de pintura."
+        "leyenda": "Pintura sobre la tela."
       }
     ]
   },
@@ -739,7 +820,7 @@
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Jornada de montaje. Para colgar la pieza se buscan cables gruesos, de 5 mm."
+        "contenido": "Jornada de montaje. A los cables colocados en los días anteriores se suman cables azules de 5 mm."
       }
     ]
   }

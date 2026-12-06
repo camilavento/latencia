@@ -31,3 +31,11 @@
 - Archivos: `datos/registros.json`, `medios/2026-11-02/prototipo.jpg`.
 - Comprobación: revisión de interfaz en 390, 768 y 1280 px.
 - Cómo revertir: `git revert` de este registro.
+
+## 2026-12-06 · v4 · Cronología completa del proyecto
+
+- Qué cambió: 7 registros nuevos (20-oct, 9-nov, 10-nov, 17-nov, 24-nov, 26-nov, 1-dic) y textos ajustados en 14 registros existentes (26-oct, 2-nov, 5-nov, 12-nov, 16-nov, 18-nov, 19-nov, 22-nov, 27-nov, 30-nov, 2-dic, 3-dic, 4-dic, 5-dic). Total: 25 registros. Imágenes y videos sin cambios.
+- Por qué: la cronología sigue el relato del equipo sobre qué se hizo cada día.
+- Archivos: `datos/registros.json`.
+- Comprobación: revisión de interfaz en 390, 768 y 1280 px, 0 fallas.
+- Cómo revertir: `git revert` de este registro.
