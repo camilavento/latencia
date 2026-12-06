@@ -72,3 +72,12 @@
 - Quedan fuera: capturas de notas y de mapas, fotos de productos (cables), fotos con personas en primer plano, duplicados y stickers.
 - Comprobación: revisión de interfaz en 390, 768 y 1280 px, 0 fallas; ninguna imagen rota en el navegador.
 - Cómo revertir: `git revert` de este registro.
+
+## 2026-12-06 · v4.5 · Apuntes de clase de la bitácora del taller
+
+- Qué cambió: apuntes de clase resumidos del 19, 22 y 29 de octubre y del 5 de noviembre; descripción ampliada del prototipo del 2 de noviembre; 9 imágenes y 1 video: pizarra y presentación del 22 oct, lámina del 26 oct, video de protoboard del 2 nov y 5 bocetos del 5 nov.
+- Por qué: incorporar el contenido de la bitácora del taller de interacción digital, desde el 19 de octubre.
+- Fuente: repositorio público de la bitácora del taller (carpeta `Clases`, del 19 de octubre al 5 de noviembre). El documento de Google compartido no se pudo abrir con la conexión disponible y no se incorporó.
+- Archivos: `datos/registros.json`, `medios/`.
+- Comprobación: revisión de interfaz en 390, 768 y 1280 px, 0 fallas; ninguna imagen rota en el navegador.
+- Cómo revertir: `git revert` de este registro.
