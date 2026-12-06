@@ -39,3 +39,11 @@
 - Archivos: `datos/registros.json`.
 - Comprobación: revisión de interfaz en 390, 768 y 1280 px, 0 fallas.
 - Cómo revertir: `git revert` de este registro.
+
+## 2026-12-06 · v4.1 · Registro del 20 de octubre
+
+- Qué cambió: el registro del 20 de octubre pasa de "Conformación del grupo" a "Creación del grupo de WhatsApp".
+- Por qué: ese día se creó el grupo de WhatsApp; la confirmación del grupo fue un lunes.
+- Archivos: `datos/registros.json`.
+- Comprobación: lectura del registro en el navegador.
+- Cómo revertir: `git revert` de este registro.

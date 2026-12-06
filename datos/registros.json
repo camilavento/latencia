@@ -2,11 +2,11 @@
   {
     "id": "2026-10-20",
     "fecha": "2026-10-20",
-    "titulo": "Conformación del grupo",
+    "titulo": "Creación del grupo de WhatsApp",
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Se conforma el grupo de trabajo."
+        "contenido": "Se crea el grupo de WhatsApp para el proyecto."
       }
     ]
   },
