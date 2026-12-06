@@ -169,6 +169,13 @@
       },
       {
         "tipo": "imagen",
+        "archivo": "2026-10-26/papelografo-2.jpg",
+        "ancho": 1200,
+        "alto": 1600,
+        "alt": "Papelógrafo en el suelo con fotos impresas, notas y dibujos, visto desde arriba"
+      },
+      {
+        "tipo": "imagen",
         "archivo": "2026-10-26/pizarra.jpg",
         "ancho": 1600,
         "alto": 1200,
@@ -394,6 +401,13 @@
             "ancho": 1600,
             "alto": 1200,
             "alt": "Estructura de alambre vista de lado"
+          },
+          {
+            "archivo": "2026-11-16/alambre-3.jpg",
+            "miniatura": "2026-11-16/alambre-3-m.jpg",
+            "ancho": 1600,
+            "alto": 1200,
+            "alt": "Estructura de alambre en forma de óvalo con una cruz, sobre una mesa"
           },
           {
             "archivo": "2026-11-16/piel-venas-1.jpg",
@@ -668,6 +682,34 @@
             "ancho": 1200,
             "alto": 1600,
             "alt": "Tela roja fruncida en celdas"
+          },
+          {
+            "archivo": "2026-11-30/cubierta-tela.jpg",
+            "miniatura": "2026-11-30/cubierta-tela-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Estructura cubierta con tela color crema, colgada de un soporte"
+          },
+          {
+            "archivo": "2026-11-30/telas-rojas.jpg",
+            "miniatura": "2026-11-30/telas-rojas-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Retazos de tela roja y burdeos con costuras, sobre un plato"
+          },
+          {
+            "archivo": "2026-11-30/maquina.jpg",
+            "miniatura": "2026-11-30/maquina-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Tela crema con pliegues bajo la aguja de una máquina de coser"
+          },
+          {
+            "archivo": "2026-11-30/telas-monton.jpg",
+            "miniatura": "2026-11-30/telas-monton-m.jpg",
+            "ancho": 899,
+            "alto": 1599,
+            "alt": "Montón de telas beige, crema y roja"
           }
         ],
         "leyenda": "Estructura, luces y texturas de tela."
@@ -717,8 +759,49 @@
             "ancho": 1200,
             "alto": 1600,
             "alt": "Telas rojas, burdeos y color piel sobre la estructura"
+          },
+          {
+            "archivo": "2026-12-02/armado.jpg",
+            "miniatura": "2026-12-02/armado-m.jpg",
+            "ancho": 900,
+            "alto": 1600,
+            "alt": "La pieza con telas rojas y color piel mientras se arma, y retazos en primer plano"
           }
         ]
+      },
+      {
+        "tipo": "galeria",
+        "imagenes": [
+          {
+            "archivo": "2026-12-02/compra-vellon-1.jpg",
+            "miniatura": "2026-12-02/compra-vellon-1-m.jpg",
+            "ancho": 899,
+            "alto": 1599,
+            "alt": "Vellón rojo en un exhibidor de la tienda"
+          },
+          {
+            "archivo": "2026-12-02/compra-vellon-2.jpg",
+            "miniatura": "2026-12-02/compra-vellon-2-m.jpg",
+            "ancho": 899,
+            "alto": 1599,
+            "alt": "Estante de vellón de colores con cartel de oferta"
+          },
+          {
+            "archivo": "2026-12-02/compra-tela-1.jpg",
+            "miniatura": "2026-12-02/compra-tela-1-m.jpg",
+            "ancho": 899,
+            "alto": 1599,
+            "alt": "Tela roja y rosada traslúcida en la tienda"
+          },
+          {
+            "archivo": "2026-12-02/compra-tela-2.jpg",
+            "miniatura": "2026-12-02/compra-tela-2-m.jpg",
+            "ancho": 1599,
+            "alto": 899,
+            "alt": "Rollos de tela verde, roja, crema y burdeos en un estante"
+          }
+        ],
+        "leyenda": "Compra de vellón y telas."
       },
       {
         "tipo": "video",
@@ -777,6 +860,34 @@
             "ancho": 1280,
             "alto": 960,
             "alt": "La pieza sobre una mesa, junto a las telas"
+          },
+          {
+            "archivo": "2026-12-03/telas-sobre-estructura.jpg",
+            "miniatura": "2026-12-03/telas-sobre-estructura-m.jpg",
+            "ancho": 900,
+            "alto": 1600,
+            "alt": "Estructura con telas beige, crema y burdeos, y un paño rojo colgando"
+          },
+          {
+            "archivo": "2026-12-03/estructura-cubierta-1.jpg",
+            "miniatura": "2026-12-03/estructura-cubierta-1-m.jpg",
+            "ancho": 960,
+            "alto": 1280,
+            "alt": "Estructura de alambre cubierta con tela crema traslúcida"
+          },
+          {
+            "archivo": "2026-12-03/estructura-cubierta-2.jpg",
+            "miniatura": "2026-12-03/estructura-cubierta-2-m.jpg",
+            "ancho": 960,
+            "alto": 1280,
+            "alt": "Estructura cubierta con tela traslúcida, con las varillas a la vista"
+          },
+          {
+            "archivo": "2026-12-03/piel-roja.jpg",
+            "miniatura": "2026-12-03/piel-roja-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "La pieza con una tela roja arrugada y otra burdeos sobre la cubierta crema"
           }
         ]
       },
@@ -821,6 +932,47 @@
         "alto": 474,
         "alt": "Video: tela pintada sobre la estructura",
         "leyenda": "Pintura sobre la tela."
+      },
+      {
+        "tipo": "galeria",
+        "imagenes": [
+          {
+            "archivo": "2026-12-04/ref-1.jpg",
+            "miniatura": "2026-12-04/ref-1-m.jpg",
+            "ancho": 738,
+            "alto": 1600,
+            "alt": "Referencia: prenda de tela traslúcida con textura de piel"
+          },
+          {
+            "archivo": "2026-12-04/ref-2.jpg",
+            "miniatura": "2026-12-04/ref-2-m.jpg",
+            "ancho": 738,
+            "alto": 1600,
+            "alt": "Referencia: instalación de hilos rojos que recubren una sala"
+          },
+          {
+            "archivo": "2026-12-04/ref-3.jpg",
+            "miniatura": "2026-12-04/ref-3-m.jpg",
+            "ancho": 738,
+            "alto": 1600,
+            "alt": "Referencia: tejido oxidado de tonos amarillos y café"
+          },
+          {
+            "archivo": "2026-12-04/ref-4.jpg",
+            "miniatura": "2026-12-04/ref-4-m.jpg",
+            "ancho": 738,
+            "alto": 1600,
+            "alt": "Referencia: pasillo recubierto de material rojizo"
+          },
+          {
+            "archivo": "2026-12-04/ref-5.jpg",
+            "miniatura": "2026-12-04/ref-5-m.jpg",
+            "ancho": 738,
+            "alto": 1600,
+            "alt": "Referencia: mancha de color burdeos y rosa sobre papel"
+          }
+        ],
+        "leyenda": "Imágenes de referencia guardadas ese día."
       }
     ]
   },

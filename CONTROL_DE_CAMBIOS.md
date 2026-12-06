@@ -63,3 +63,12 @@
 - Archivos: `css/componentes/registro.css`, `index.html`, `404.html`.
 - Comprobación: revisión de interfaz en 390, 768 y 1280 px.
 - Cómo revertir: `git revert` de este registro.
+
+## 2026-12-06 · v4.4 · Fotos restantes del chat de WhatsApp
+
+- Qué cambió: 22 fotos del chat, ubicadas por la fecha del archivo: 26 oct (1), 16 nov (1), 30 nov (4), 2 dic (5, incluida una galería nueva de compras), 3 dic (4) y 4 dic (galería nueva de 5 referencias). Quedan 166 archivos JPG en `medios/` (imágenes y miniaturas).
+- Por qué: cargar las fotos del proceso que aún no estaban en la bitácora.
+- Archivos: `datos/registros.json`, `medios/`.
+- Quedan fuera: capturas de notas y de mapas, fotos de productos (cables), fotos con personas en primer plano, duplicados y stickers.
+- Comprobación: revisión de interfaz en 390, 768 y 1280 px, 0 fallas; ninguna imagen rota en el navegador.
+- Cómo revertir: `git revert` de este registro.
