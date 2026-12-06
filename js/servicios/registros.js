@@ -1,6 +1,6 @@
 import { esFechaValida } from "../utilidades/fechas.js";
 
-const TIPOS = ["texto", "imagen", "video", "audio"];
+const TIPOS = ["texto", "imagen", "galeria", "video", "audio", "enlace"];
 
 function claveOrden(registro) {
   return `${registro.fecha} ${registro.hora ?? "00:00"}`;

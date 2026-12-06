@@ -29,6 +29,17 @@ Abrir `http://localhost:8170/`. Con `http://localhost:8170/?ejemplo` se ve una v
 }
 ```
 
+Otros bloques:
+
+```json
+{ "tipo": "galeria", "leyenda": "Leyenda", "imagenes": [
+  { "archivo": "2026-12-06/a.jpg", "miniatura": "2026-12-06/a-m.jpg", "ancho": 1600, "alto": 1200, "alt": "Descripción" }
+] },
+{ "tipo": "enlace", "url": "https://ejemplo.cl", "texto": "Texto del enlace" }
+```
+
+La galería muestra miniaturas cuadradas; cada una abre la imagen completa. Los enlaces abren en otra pestaña.
+
 `hora`, `titulo`, `leyenda`, `poster` y `bucle` son opcionales. Los bloques se muestran en el orden en que se escriben. Cada registro tiene enlace propio (`#id`).
 
 Formatos: imágenes JPG, PNG o WebP; video MP4 (H.264); audio MP3 o M4A. GitHub admite archivos de hasta 100 MB.

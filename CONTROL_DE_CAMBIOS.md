@@ -15,3 +15,11 @@
 - Archivos: `css/tokens.css`, `css/base.css`, `css/componentes/cabecera.css`, `css/componentes/registro.css`, `css/componentes/estado.css`, `index.html`, `404.html`, `favicon.svg`, `img/textura-tela.jpg`.
 - Comprobación: revisión de interfaz en 390, 768 y 1280 px (vista vacía, vista de ejemplo y 404), 0 fallas.
 - Cómo revertir: `git revert` de este registro.
+
+## 2026-12-06 · v3 · Primeros 18 registros
+
+- Qué cambió: 18 registros del 22 de octubre al 5 de diciembre de 2026, con 59 imágenes y 7 videos. Bloques nuevos de galería y de enlace.
+- Por qué: cargar el proceso del proyecto con sus fechas.
+- Archivos: `datos/registros.json`, `medios/`, `js/componentes/bloques.js`, `js/componentes/registro.js`, `js/servicios/registros.js`, `css/componentes/medios.css`, `index.html`, `404.html`, `README.md`, `ARQUITECTURA.md`.
+- Comprobación: `node --check` en los módulos; revisión de interfaz en 390, 768 y 1280 px, 0 fallas.
+- Cómo revertir: `git revert` de este registro.

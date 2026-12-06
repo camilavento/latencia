@@ -31,3 +31,58 @@
 .medio--audio .medio__leyenda {
   margin: 0 0 var(--e-1);
 }
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--e-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.galeria__enlace {
+  display: block;
+  overflow: hidden;
+  background: var(--banda);
+}
+
+.galeria__enlace img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  transition:
+    transform 0.25s ease,
+    opacity 0.25s ease;
+}
+
+.galeria__enlace:hover img {
+  transform: scale(1.04);
+  opacity: 0.88;
+}
+
+.galeria__enlace:focus-visible {
+  outline: 3px solid var(--acento);
+  outline-offset: -3px;
+}
+
+.registro__enlace a {
+  font-weight: 700;
+}
+
+.registro__enlace-nota {
+  font-size: var(--t-chico);
+  color: var(--texto-suave);
+}
+
+@media (max-width: 600px) {
+  .galeria {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .galeria__enlace img {
+    transition: none;
+  }
+}

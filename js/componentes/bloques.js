@@ -72,7 +72,47 @@ function audio(bloque) {
   ]);
 }
 
-const CONSTRUCTORES = { texto, imagen, video, audio };
+function galeria(bloque) {
+  const imagenes = (bloque.imagenes ?? []).map((foto) =>
+    crear("li", { clase: "galeria__item" }, [
+      crear(
+        "a",
+        {
+          clase: "galeria__enlace",
+          atributos: { href: RUTA_MEDIOS + foto.archivo, "aria-label": `Ver imagen: ${foto.alt}` },
+        },
+        [
+          crear("img", {
+            atributos: {
+              src: RUTA_MEDIOS + (foto.miniatura ?? foto.archivo),
+              alt: foto.alt ?? "",
+              width: foto.ancho,
+              height: foto.alto,
+              loading: "lazy",
+              decoding: "async",
+            },
+          }),
+        ],
+      ),
+    ]),
+  );
+  return crear("figure", { clase: "medio medio--galeria" }, [
+    crear("ul", { clase: "galeria" }, imagenes),
+    leyenda(bloque),
+  ]);
+}
+
+function enlace(bloque) {
+  return crear("p", { clase: "registro__enlace" }, [
+    crear("a", {
+      texto: bloque.texto,
+      atributos: { href: bloque.url, target: "_blank", rel: "noopener" },
+    }),
+    crear("span", { clase: "registro__enlace-nota", texto: " (abre en otra pestaña)" }),
+  ]);
+}
+
+const CONSTRUCTORES = { texto, imagen, video, audio, galeria, enlace };
 
 export function crearBloque(bloque) {
   return CONSTRUCTORES[bloque.tipo](bloque);

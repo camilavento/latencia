@@ -2,11 +2,18 @@ import { crear } from "../utilidades/dom.js";
 import { diaSemana, fechaLarga } from "../utilidades/fechas.js";
 import { crearBloque } from "./bloques.js";
 
-const NOMBRES_TIPO = { texto: "Texto", imagen: "Imagen", video: "Video", audio: "Audio" };
+const NOMBRES_TIPO = {
+  texto: "Texto",
+  imagen: "Imagen",
+  galeria: "Imagen",
+  video: "Video",
+  audio: "Audio",
+  enlace: "Enlace",
+};
 
 function tiposDelRegistro(bloques) {
   const tipos = [...new Set(bloques.map((bloque) => bloque.tipo))];
-  return tipos.map((tipo) => NOMBRES_TIPO[tipo]).join(", ");
+  return [...new Set(tipos.map((tipo) => NOMBRES_TIPO[tipo]))].join(", ");
 }
 
 function fecha(registro) {

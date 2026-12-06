@@ -26,7 +26,7 @@ flowchart LR
 | `js/servicios/registros.js` | Lee el JSON, valida fechas, ordena del más reciente al más antiguo | `cargarRegistros(archivo)` | `utilidades/fechas.js` |
 | `js/componentes/cabecera.js` | Título, bajada y resumen (cantidad y rango de fechas) | `render(contenedor, datos)` | `dom`, `fechas` |
 | `js/componentes/registro.js` | Un registro: fecha, tipos de contenido, título y bloques | `render(contenedor, registros)` | `bloques`, `dom`, `fechas` |
-| `js/componentes/bloques.js` | Bloques de texto, imagen, video y audio | `crearBloque(bloque)` | `dom` |
+| `js/componentes/bloques.js` | Bloques de texto, imagen, galería, video, audio y enlace | `crearBloque(bloque)` | `dom` |
 | `js/componentes/estado.js` | Estados cargando, vacío y error | `render(contenedor, nombre)` | `dom` |
 | `js/utilidades/` | Fechas en español y creación de elementos | funciones puras | — |
 | `img/` | Textura de la cabecera | — | — |

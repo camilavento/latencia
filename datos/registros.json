@@ -1,1 +1,745 @@
-[]
+[
+  {
+    "id": "2026-10-22",
+    "fecha": "2026-10-22",
+    "titulo": "Encargo y salida de campo",
+    "bloques": [
+      {
+        "tipo": "texto",
+        "contenido": "Se fija la salida de campo al Matadero Franklin para el domingo 25 de octubre, a las 11:00.\n\nEncargo para el lunes 26 de octubre: concepto, investigación de campo, revisión bibliográfica y definición de usuario. Se monta a las 9:30, con un objeto indicial y un papelógrafo de al menos un pliego."
+      }
+    ]
+  },
+  {
+    "id": "2026-10-25",
+    "fecha": "2026-10-25",
+    "titulo": "Visita al Matadero Franklin",
+    "bloques": [
+      {
+        "tipo": "texto",
+        "contenido": "Recorrido por el Matadero Franklin con registro en fotos y videos. De este registro salen las imágenes que se imprimen para el papelógrafo."
+      },
+      {
+        "tipo": "galeria",
+        "imagenes": [
+          {
+            "archivo": "2026-10-25/vitrina-carne.jpg",
+            "miniatura": "2026-10-25/vitrina-carne-m.jpg",
+            "ancho": 1600,
+            "alto": 1200,
+            "alt": "Vitrina con longanizas, cortes de cerdo y una cabeza de cerdo, con carteles de precio"
+          },
+          {
+            "archivo": "2026-10-25/techo-cables.jpg",
+            "miniatura": "2026-10-25/techo-cables-m.jpg",
+            "ancho": 1600,
+            "alto": 1600,
+            "alt": "Techo del galpón con vigas y cables naranjos sobre los puestos de carne"
+          },
+          {
+            "archivo": "2026-10-25/pollo.jpg",
+            "miniatura": "2026-10-25/pollo-m.jpg",
+            "ancho": 1600,
+            "alto": 1200,
+            "alt": "Bandejas con pollo y patas de pollo"
+          },
+          {
+            "archivo": "2026-10-25/mural.jpg",
+            "miniatura": "2026-10-25/mural-m.jpg",
+            "ancho": 1600,
+            "alto": 1600,
+            "alt": "Mural en blanco y negro de un camión bajo el letrero Matadero-Palma"
+          },
+          {
+            "archivo": "2026-10-25/carros-carne.jpg",
+            "miniatura": "2026-10-25/carros-carne-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Carros de supermercado cargados con carne en un pasillo exterior"
+          },
+          {
+            "archivo": "2026-10-25/pasillo-angosto.jpg",
+            "miniatura": "2026-10-25/pasillo-angosto-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Pasillo angosto entre muros altos"
+          },
+          {
+            "archivo": "2026-10-25/pasillo-cerrado.jpg",
+            "miniatura": "2026-10-25/pasillo-cerrado-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Pasillo con cortinas metálicas cerradas"
+          },
+          {
+            "archivo": "2026-10-25/virgen.jpg",
+            "miniatura": "2026-10-25/virgen-m.jpg",
+            "ancho": 1600,
+            "alto": 1600,
+            "alt": "Imagen de la Virgen con velas y flores, sobre un muro de ladrillo azul"
+          },
+          {
+            "archivo": "2026-10-25/cajas-carne.jpg",
+            "miniatura": "2026-10-25/cajas-carne-m.jpg",
+            "ancho": 1600,
+            "alto": 1600,
+            "alt": "Cajas con cortes de carne junto a un cartel de oferta"
+          },
+          {
+            "archivo": "2026-10-25/carne-colgada.jpg",
+            "miniatura": "2026-10-25/carne-colgada-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Carne colgada tras el mostrador de un puesto"
+          },
+          {
+            "archivo": "2026-10-25/pescados.jpg",
+            "miniatura": "2026-10-25/pescados-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Pescados sobre un mesón de acero"
+          },
+          {
+            "archivo": "2026-10-25/contenedor.jpg",
+            "miniatura": "2026-10-25/contenedor-m.jpg",
+            "ancho": 1600,
+            "alto": 1200,
+            "alt": "Contenedor con restos de carne en la calle"
+          }
+        ],
+        "leyenda": "Registro fotográfico de la visita."
+      },
+      {
+        "tipo": "video",
+        "archivo": "2026-10-25/carros.mp4",
+        "poster": "2026-10-25/carros.jpg",
+        "ancho": 720,
+        "alto": 1280,
+        "alt": "Video: carros con carne en un pasillo del matadero",
+        "leyenda": "Traslado de carne en carros."
+      },
+      {
+        "tipo": "video",
+        "archivo": "2026-10-25/flores.mp4",
+        "poster": "2026-10-25/flores.jpg",
+        "ancho": 720,
+        "alto": 1280,
+        "alt": "Video: puesto de flores del matadero",
+        "leyenda": "Puesto de flores."
+      }
+    ]
+  },
+  {
+    "id": "2026-10-26",
+    "fecha": "2026-10-26",
+    "titulo": "Papelógrafo y conceptos",
+    "bloques": [
+      {
+        "tipo": "texto",
+        "contenido": "Montaje del papelógrafo con las fotos impresas de la visita.\n\nObservaciones: destacan el rojo, el azul y el amarillo, con algo de verde. En el techo hay un gran sistema de cables. Multicultura."
+      },
+      {
+        "tipo": "imagen",
+        "archivo": "2026-10-26/papelografo.jpg",
+        "ancho": 1200,
+        "alto": 1600,
+        "alt": "Papelógrafo en el suelo con fotos impresas del matadero y anotaciones"
+      },
+      {
+        "tipo": "imagen",
+        "archivo": "2026-10-26/pizarra.jpg",
+        "ancho": 1600,
+        "alto": 1200,
+        "alt": "Pizarra con un mapa de preguntas y de datos cualitativos y cuantitativos"
+      },
+      {
+        "tipo": "texto",
+        "contenido": "Conceptos\n\nKinesis: los colores diferencian a cada vendedor, que se identifica sin necesidad de ver qué vende. Diferenciadores entre rubros.\n\nEspacio: se comporta como un sistema desde dentro. Es el espacio mismo el que cobra vida y se navega dentro de él; a través de sus pasillos, es como si el espacio fuera un cuerpo.\n\nPatriotismo: la carne es una característica y un platillo presente en la nacionalidad del chileno. Orgullo de vender carne.\n\nHombría: hombres que se jactan de su fuerza, de manera performativa. Imagen de hombre fuerte.\n\nCultural: espacio que recopila conocimientos, creencias y cultura en relación con la carne. También el extranjero tiene su espacio dentro del mercado, lo que crea un espacio multicultural.\n\nReligioso: \"Primero Dios, después el Matadero\". Referencias religiosas y presencia de la religión dentro del matadero.\n\nDesde la visión del arte: cada integrante crea un prototipo a partir de estos conceptos, para luego crear un cadáver exquisito."
+      }
+    ]
+  },
+  {
+    "id": "2026-10-29",
+    "fecha": "2026-10-29",
+    "titulo": "Trabajo en clases",
+    "bloques": [
+      {
+        "tipo": "texto",
+        "contenido": "Proyecto pensado para la comunidad universitaria: un espacio de intercambio en el que los estudiantes pueden dejar sus bienes para que otros los tomen según su necesidad.\n\nEspacio creado a base de madera, cableado, papel y materiales reciclables. Espacio con límites: si no funciona, es parte de la limitación; si funciona, es parte del trueque.\n\nObjetivo: promover el compañerismo mediante el intercambio de materiales, con foco en el estudiantado universitario.\n\nConceptos: cultura (intercambio cultural basado en la tecnología) y espacio (se manipula el espacio para la manipulación de las personas en él)."
+      }
+    ]
+  },
+  {
+    "id": "2026-11-02",
+    "fecha": "2026-11-02",
+    "titulo": "Primeros prototipos",
+    "bloques": [
+      {
+        "tipo": "texto",
+        "contenido": "Presentación de los prototipos individuales.\n\nPrototipo 1: conceptos de fuerza y masculinidad, representados por un servomotor que sostiene el peso de un hueso. Funciona con una LDR: el cambio de luz cambia el ángulo del servo. De sistema y masculinidad salen conceptos como equilibrio, ángulo, levantar y fuerza."
+      },
+      {
+        "tipo": "imagen",
+        "archivo": "2026-11-02/servo.jpg",
+        "ancho": 899,
+        "alto": 1599,
+        "alt": "Protoboard con un servomotor y cables"
+      },
+      {
+        "tipo": "imagen",
+        "archivo": "2026-11-02/croquis.jpg",
+        "ancho": 1600,
+        "alto": 1131,
+        "alt": "Croquis del prototipo con notas en rojo y negro"
+      },
+      {
+        "tipo": "texto",
+        "contenido": "En la reunión de la noche se decide trabajar con biomaterial y una estructura más orgánica, centrada en el movimiento, que es lo común a todos los prototipos.\n\nPendientes para la clase siguiente: referentes y bibliografía, biomateriales, prototipado y croquis."
+      }
+    ]
+  },
+  {
+    "id": "2026-11-05",
+    "fecha": "2026-11-05",
+    "titulo": "Muestras de biomaterial",
+    "bloques": [
+      {
+        "tipo": "texto",
+        "contenido": "Se llevan a clase las tres primeras muestras de biomaterial para la revisión."
+      }
+    ]
+  },
+  {
+    "id": "2026-11-12",
+    "fecha": "2026-11-12",
+    "titulo": "Croquis, telas y pruebas de piel",
+    "bloques": [
+      {
+        "tipo": "texto",
+        "contenido": "Trabajo en clase con telas, hilo rojo y látex. El sensor de proximidad ya está comprado.\n\nEncargo: infograma y flujograma en un pliego."
+      },
+      {
+        "tipo": "galeria",
+        "imagenes": [
+          {
+            "archivo": "2026-11-12/croquis-1.jpg",
+            "miniatura": "2026-11-12/croquis-1-m.jpg",
+            "ancho": 1251,
+            "alto": 1600,
+            "alt": "Croquis a mano con notas del funcionamiento (1 de 5)"
+          },
+          {
+            "archivo": "2026-11-12/croquis-2.jpg",
+            "miniatura": "2026-11-12/croquis-2-m.jpg",
+            "ancho": 1359,
+            "alto": 1600,
+            "alt": "Croquis a mano con notas del funcionamiento (2 de 5)"
+          },
+          {
+            "archivo": "2026-11-12/croquis-3.jpg",
+            "miniatura": "2026-11-12/croquis-3-m.jpg",
+            "ancho": 1050,
+            "alto": 1600,
+            "alt": "Croquis a mano con notas del funcionamiento (3 de 5)"
+          },
+          {
+            "archivo": "2026-11-12/croquis-4.jpg",
+            "miniatura": "2026-11-12/croquis-4-m.jpg",
+            "ancho": 1600,
+            "alto": 737,
+            "alt": "Croquis a mano con notas del funcionamiento (4 de 5)"
+          },
+          {
+            "archivo": "2026-11-12/croquis-5.jpg",
+            "miniatura": "2026-11-12/croquis-5-m.jpg",
+            "ancho": 1600,
+            "alto": 1197,
+            "alt": "Croquis a mano con notas del funcionamiento (5 de 5)"
+          }
+        ],
+        "leyenda": "Croquis."
+      },
+      {
+        "tipo": "galeria",
+        "imagenes": [
+          {
+            "archivo": "2026-11-12/fruncido-1.jpg",
+            "miniatura": "2026-11-12/fruncido-1-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Tres muestras de tela burdeos fruncida en celdas"
+          },
+          {
+            "archivo": "2026-11-12/fruncido-2.jpg",
+            "miniatura": "2026-11-12/fruncido-2-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Muestra de tela burdeos fruncida en celdas"
+          },
+          {
+            "archivo": "2026-11-12/fruncido-3.jpg",
+            "miniatura": "2026-11-12/fruncido-3-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Muestra de tela roja fruncida con látex entre las celdas"
+          },
+          {
+            "archivo": "2026-11-12/fruncido-4.jpg",
+            "miniatura": "2026-11-12/fruncido-4-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Muestra de tela roja fruncida con látex, vista de cerca"
+          },
+          {
+            "archivo": "2026-11-12/piel-1.jpg",
+            "miniatura": "2026-11-12/piel-1-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Muestra de piel de látex con manchas"
+          },
+          {
+            "archivo": "2026-11-12/piel-2.jpg",
+            "miniatura": "2026-11-12/piel-2-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Muestra de piel de látex con una vena"
+          }
+        ],
+        "leyenda": "Pruebas de fruncido en tela y de piel."
+      }
+    ]
+  },
+  {
+    "id": "2026-11-16",
+    "fecha": "2026-11-16",
+    "titulo": "Infograma y estructura de alambre",
+    "bloques": [
+      {
+        "tipo": "texto",
+        "contenido": "Se imprime el infograma en un pliego. En esta etapa el proyecto se llama Visceral.\n\nPara esta fecha se pide que cada parte funcione por separado: telas y mezclas, movimiento, luces y audio."
+      },
+      {
+        "tipo": "imagen",
+        "archivo": "2026-11-16/infograma.jpg",
+        "ancho": 1120,
+        "alto": 1600,
+        "alt": "Infograma de Visceral con componentes, usuarios y secuencia de funcionamiento",
+        "leyenda": "Infograma."
+      },
+      {
+        "tipo": "galeria",
+        "imagenes": [
+          {
+            "archivo": "2026-11-16/alambre-1.jpg",
+            "miniatura": "2026-11-16/alambre-1-m.jpg",
+            "ancho": 1600,
+            "alto": 1200,
+            "alt": "Estructura de alambre ovalada sobre una mesa"
+          },
+          {
+            "archivo": "2026-11-16/alambre-2.jpg",
+            "miniatura": "2026-11-16/alambre-2-m.jpg",
+            "ancho": 1600,
+            "alto": 1200,
+            "alt": "Estructura de alambre vista de lado"
+          },
+          {
+            "archivo": "2026-11-16/piel-venas-1.jpg",
+            "miniatura": "2026-11-16/piel-venas-1-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Muestra de piel con venas dibujadas"
+          },
+          {
+            "archivo": "2026-11-16/piel-venas-2.jpg",
+            "miniatura": "2026-11-16/piel-venas-2-m.jpg",
+            "ancho": 1600,
+            "alto": 1200,
+            "alt": "Detalle de las venas sobre la piel"
+          }
+        ],
+        "leyenda": "Primera estructura de alambre y pruebas de piel con venas."
+      }
+    ]
+  },
+  {
+    "id": "2026-11-18",
+    "fecha": "2026-11-18",
+    "titulo": "Compra de telas",
+    "bloques": [
+      {
+        "tipo": "texto",
+        "contenido": "Se compran dos telas, 2 metros en total."
+      },
+      {
+        "tipo": "imagen",
+        "archivo": "2026-11-18/telas.jpg",
+        "ancho": 899,
+        "alto": 1599,
+        "alt": "Tela roja y tela color piel"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-19",
+    "fecha": "2026-11-19",
+    "titulo": "Armado de la estructura",
+    "bloques": [
+      {
+        "tipo": "texto",
+        "contenido": "Jornada de armado: se compra alambre y se da forma a la estructura. Primera prueba de cubierta con tela."
+      },
+      {
+        "tipo": "galeria",
+        "imagenes": [
+          {
+            "archivo": "2026-11-19/estructura-1.jpg",
+            "miniatura": "2026-11-19/estructura-1-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Estructura de alambre con anillos y varillas"
+          },
+          {
+            "archivo": "2026-11-19/estructura-2.jpg",
+            "miniatura": "2026-11-19/estructura-2-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Estructura de alambre vista desde otro ángulo"
+          },
+          {
+            "archivo": "2026-11-19/cubierta-1.jpg",
+            "miniatura": "2026-11-19/cubierta-1-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Estructura colgada y cubierta con tela traslúcida"
+          },
+          {
+            "archivo": "2026-11-19/cubierta-2.jpg",
+            "miniatura": "2026-11-19/cubierta-2-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Estructura cubierta con tela traslúcida, vista de frente"
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "contenido": "El proyecto pasa a llamarse MOORD. En los Países Bajos, moord se refiere al asesinato con premeditación y alevosía.\n\nQué: instalación artística interactiva, un órgano que genera incomodidad y morbo visual, lo que activa el acercamiento de las personas. Luces, música y movimiento reaccionan al acercamiento y al tacto.\n\nPor qué: explorar la relación entre arte, percepción, religión y lo visceral.\n\nReferentes: Julia Lohmann (biomaterial de algas con texturas traslúcidas que imitan pieles, cartílagos y membranas), Jana Sterbak (carne como material escultórico y textil) y Agi Haines (materialidad de la carne)."
+      }
+    ]
+  },
+  {
+    "id": "2026-11-22",
+    "fecha": "2026-11-22",
+    "titulo": "Tablero de referencias y lámina",
+    "bloques": [
+      {
+        "tipo": "enlace",
+        "url": "https://pin.it/46bKMcIbZ",
+        "texto": "Tablero de referencias en Pinterest"
+      },
+      {
+        "tipo": "texto",
+        "contenido": "Lámina del proyecto. Los espacios del prototipo físico quedan vacíos mientras se termina."
+      },
+      {
+        "tipo": "imagen",
+        "archivo": "2026-11-22/lamina.jpg",
+        "ancho": 1035,
+        "alto": 1600,
+        "alt": "Lámina de MOORD, instalación artística e interactiva",
+        "leyenda": "Lámina, primera página."
+      }
+    ]
+  },
+  {
+    "id": "2026-11-27",
+    "fecha": "2026-11-27",
+    "titulo": "Estructura cubierta",
+    "bloques": [
+      {
+        "tipo": "texto",
+        "contenido": "En el bolsillo de tela donde van las luces LED se ponen tres capas de algodón plano."
+      },
+      {
+        "tipo": "video",
+        "archivo": "2026-11-27/estructura.mp4",
+        "poster": "2026-11-27/estructura.jpg",
+        "ancho": 478,
+        "alto": 850,
+        "alt": "Video: estructura cubierta con tela color piel",
+        "leyenda": "Avance del día."
+      }
+    ]
+  },
+  {
+    "id": "2026-11-28",
+    "fecha": "2026-11-28",
+    "titulo": "Circuito y luces",
+    "bloques": [
+      {
+        "tipo": "imagen",
+        "archivo": "2026-11-28/luces.jpg",
+        "ancho": 1536,
+        "alto": 1536,
+        "alt": "Tira de luces LED encendida y conectada a un circuito sobre la mesa"
+      },
+      {
+        "tipo": "imagen",
+        "archivo": "2026-11-28/esquema.jpg",
+        "ancho": 900,
+        "alto": 1600,
+        "alt": "Esquema a mano del circuito"
+      },
+      {
+        "tipo": "texto",
+        "contenido": "Código para ESP32: la tira de luces LED recorre colores de piel y carne, con un latido. Con un cuerpo cerca, medido por el sensor de distancia HC-SR04, el color se mueve más rápido, brilla más y el latido sube de 40 a 150 pulsaciones por minuto. Tres LDR funcionan como teclas: cada una dispara su propia nota MIDI.\n\nPaleta de la tira: sangre oscura, rojo carne, rosa salmón, beige durazno, beige, beige claro cálido y piel rosada."
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30",
+    "fecha": "2026-11-30",
+    "titulo": "Presentación y nuevo nombre",
+    "bloques": [
+      {
+        "tipo": "texto",
+        "contenido": "Presentación en clase. El proyecto pasa a llamarse LATENCIA.\n\nQué: es una instalación artística e interactiva que presenta una máquina que intenta imitar a un organismo. Mediante luces, sonidos y movimientos, reacciona ante la presencia de las personas, simulando comportamientos que asociamos con la vida.\n\nPor qué: la obra busca cuestionar los límites entre lo orgánico y lo artificial, explorando cómo la tecnología puede imitar características de la vida y generar una percepción de ella."
+      },
+      {
+        "tipo": "imagen",
+        "archivo": "2026-11-30/lamina.jpg",
+        "ancho": 1035,
+        "alto": 1600,
+        "alt": "Lámina de LATENCIA",
+        "leyenda": "Lámina, primera página."
+      },
+      {
+        "tipo": "galeria",
+        "imagenes": [
+          {
+            "archivo": "2026-11-30/cubierta.jpg",
+            "miniatura": "2026-11-30/cubierta-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Estructura de alambre bajo una tela traslúcida"
+          },
+          {
+            "archivo": "2026-11-30/luces.jpg",
+            "miniatura": "2026-11-30/luces-m.jpg",
+            "ancho": 1536,
+            "alto": 1536,
+            "alt": "Luces LED encendidas dentro de la estructura"
+          },
+          {
+            "archivo": "2026-11-30/piezas.jpg",
+            "miniatura": "2026-11-30/piezas-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Piezas de tela roja, burdeos y color piel sobre una mesa"
+          },
+          {
+            "archivo": "2026-11-30/pliegues.jpg",
+            "miniatura": "2026-11-30/pliegues-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Tela color crema con pliegues cosidos"
+          },
+          {
+            "archivo": "2026-11-30/costura.jpg",
+            "miniatura": "2026-11-30/costura-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Costura de los pliegues en la máquina de coser"
+          },
+          {
+            "archivo": "2026-11-30/textura-rosa.jpg",
+            "miniatura": "2026-11-30/textura-rosa-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Tela rosada con pliegues verticales"
+          },
+          {
+            "archivo": "2026-11-30/textura-beige.jpg",
+            "miniatura": "2026-11-30/textura-beige-m.jpg",
+            "ancho": 1600,
+            "alto": 1200,
+            "alt": "Tela beige con pliegues"
+          },
+          {
+            "archivo": "2026-11-30/textura-crema.jpg",
+            "miniatura": "2026-11-30/textura-crema-m.jpg",
+            "ancho": 1600,
+            "alto": 1200,
+            "alt": "Tela crema con pliegues"
+          },
+          {
+            "archivo": "2026-11-30/textura-roja.jpg",
+            "miniatura": "2026-11-30/textura-roja-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Tela roja fruncida en celdas"
+          }
+        ],
+        "leyenda": "Estructura, luces y texturas de tela."
+      }
+    ]
+  },
+  {
+    "id": "2026-12-02",
+    "fecha": "2026-12-02",
+    "titulo": "Telas sobre la estructura",
+    "bloques": [
+      {
+        "tipo": "texto",
+        "contenido": "Compra de tela elástica y vellón. Jornada de armado de las telas sobre la estructura y primeras fotos de la pieza colgada."
+      },
+      {
+        "tipo": "galeria",
+        "imagenes": [
+          {
+            "archivo": "2026-12-02/colgada-1.jpg",
+            "miniatura": "2026-12-02/colgada-1-m.jpg",
+            "ancho": 894,
+            "alto": 1599,
+            "alt": "La pieza colgada de una cuerda roja frente a un muro de madera"
+          },
+          {
+            "archivo": "2026-12-02/colgada-2.jpg",
+            "miniatura": "2026-12-02/colgada-2-m.jpg",
+            "ancho": 829,
+            "alto": 1600,
+            "alt": "La pieza colgada, vista completa con la tela que cae al suelo"
+          },
+          {
+            "archivo": "2026-12-02/telas.jpg",
+            "miniatura": "2026-12-02/telas-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Telas rojas, burdeos y color piel sobre la estructura"
+          }
+        ]
+      },
+      {
+        "tipo": "video",
+        "archivo": "2026-12-02/detalle.mp4",
+        "poster": "2026-12-02/detalle.jpg",
+        "ancho": 576,
+        "alto": 1024,
+        "alt": "Video: detalle de las telas rojas y burdeos",
+        "leyenda": "Detalle de las telas."
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03",
+    "fecha": "2026-12-03",
+    "titulo": "Presentación y lista de cambios",
+    "bloques": [
+      {
+        "tipo": "texto",
+        "contenido": "Presentación en clase y comentarios de los profesores."
+      },
+      {
+        "tipo": "galeria",
+        "imagenes": [
+          {
+            "archivo": "2026-12-03/telas-1.jpg",
+            "miniatura": "2026-12-03/telas-1-m.jpg",
+            "ancho": 960,
+            "alto": 1280,
+            "alt": "Piezas de tela fruncida rojas, burdeos y rosadas sobre una mesa"
+          },
+          {
+            "archivo": "2026-12-03/telas-2.jpg",
+            "miniatura": "2026-12-03/telas-2-m.jpg",
+            "ancho": 960,
+            "alto": 1280,
+            "alt": "Piezas de tela ordenadas por color"
+          },
+          {
+            "archivo": "2026-12-03/piel.jpg",
+            "miniatura": "2026-12-03/piel-m.jpg",
+            "ancho": 960,
+            "alto": 1280,
+            "alt": "Estructura cubierta con piel traslúcida"
+          },
+          {
+            "archivo": "2026-12-03/abertura.jpg",
+            "miniatura": "2026-12-03/abertura-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "La pieza con una abertura de tela roja y burdeos"
+          },
+          {
+            "archivo": "2026-12-03/mesa.jpg",
+            "miniatura": "2026-12-03/mesa-m.jpg",
+            "ancho": 1280,
+            "alto": 960,
+            "alt": "La pieza sobre una mesa, junto a las telas"
+          },
+          {
+            "archivo": "2026-12-03/maqueta.jpg",
+            "miniatura": "2026-12-03/maqueta-m.jpg",
+            "ancho": 1200,
+            "alto": 1600,
+            "alt": "Maqueta pequeña de la pieza colgada de un alambre"
+          }
+        ]
+      },
+      {
+        "tipo": "texto",
+        "contenido": "Cambios en la pieza: cortar el fierro saliente; ubicar todos los servos en una parte y ponerles hilo; poner malla de piel en la abertura y hacerla evidente; pintar el interior; quemar las terminaciones de la tela y el satín; elegir el sector de cada tela; hacer tubos de lana; comprar cables gruesos; agregar profundidad a las telas con pintura.\n\nVideo: grotesco, carnicería, incómodo, ruidos fuertes, imágenes distorsionadas, gente caminando, sangre, trauma. Para la salida al matadero: foto del techo y ángulos diversos.\n\nEn el matadero solo un puesto permitió grabar."
+      },
+      {
+        "tipo": "video",
+        "archivo": "2026-12-03/video-horizontal.mp4",
+        "poster": "2026-12-03/video-horizontal.jpg",
+        "ancho": 848,
+        "alto": 478,
+        "alt": "Prototipo de video con tomas del matadero",
+        "leyenda": "Prototipo de video."
+      },
+      {
+        "tipo": "video",
+        "archivo": "2026-12-03/video-vertical.mp4",
+        "poster": "2026-12-03/video-vertical.jpg",
+        "ancho": 478,
+        "alto": 850,
+        "alt": "Prototipo de video en formato vertical",
+        "leyenda": "Prototipo de video, versión vertical."
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04",
+    "fecha": "2026-12-04",
+    "titulo": "Prueba de pintura",
+    "bloques": [
+      {
+        "tipo": "texto",
+        "contenido": "Prueba de pintura sobre la tela. El circuito se retira antes de pintar."
+      },
+      {
+        "tipo": "video",
+        "archivo": "2026-12-04/pintura.mp4",
+        "poster": "2026-12-04/pintura.jpg",
+        "ancho": 848,
+        "alto": 474,
+        "alt": "Video: tela pintada sobre la estructura",
+        "leyenda": "Prueba de pintura."
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05",
+    "fecha": "2026-12-05",
+    "titulo": "Montaje",
+    "bloques": [
+      {
+        "tipo": "texto",
+        "contenido": "Jornada de montaje. Para colgar la pieza se buscan cables gruesos, de 5 mm."
+      }
+    ]
+  }
+]
