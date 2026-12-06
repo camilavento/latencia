@@ -55,3 +55,11 @@
 - Archivos: `datos/registros.json`.
 - Comprobación: lectura del registro en el navegador.
 - Cómo revertir: `git revert` de este registro.
+
+## 2026-12-06 · v4.3 · Sin franja rosa en la fecha
+
+- Qué cambió: se quita la franja rosa detrás de la fecha de cada registro; la fecha queda en negrita sin fondo.
+- Por qué: no gustaba la franja.
+- Archivos: `css/componentes/registro.css`, `index.html`, `404.html`.
+- Comprobación: revisión de interfaz en 390, 768 y 1280 px.
+- Cómo revertir: `git revert` de este registro.

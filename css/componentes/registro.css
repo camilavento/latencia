@@ -16,9 +16,6 @@
 }
 
 .registro__fecha time {
-  display: inline-block;
-  padding: 4px 10px;
-  background: var(--banda);
   font-weight: 700;
 }
 
