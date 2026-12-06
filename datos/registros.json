@@ -196,21 +196,6 @@
     ]
   },
   {
-    "id": "2026-10-29",
-    "fecha": "2026-10-29",
-    "titulo": "Trabajo en clases",
-    "bloques": [
-      {
-        "tipo": "texto",
-        "contenido": "Es un proyecto pensado para la comunidad universitaria, un espacio de intercambio donde los estudiantes pueden dejar sus bienes para que otros los tomen según su necesidad.\n\nEl espacio se construye con madera, cableado, papel y materiales reciclables, y tiene límites. Si no funciona, eso forma parte de la limitación, y si funciona, forma parte del trueque.\n\nSu objetivo es promover el compañerismo mediante el intercambio de materiales, con foco en el estudiantado universitario.\n\nLos conceptos de trabajo son la cultura, entendida como un intercambio cultural basado en la tecnología, y el espacio, que se manipula para influir en las personas que están en él."
-      },
-      {
-        "tipo": "texto",
-        "contenido": "Para el lunes hay que traer el prototipo n.° 1 del proyecto y el encargo de la comunidad."
-      }
-    ]
-  },
-  {
     "id": "2026-11-02",
     "fecha": "2026-11-02",
     "titulo": "Primeros prototipos",

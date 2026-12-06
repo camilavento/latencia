@@ -122,3 +122,11 @@
 - Archivos: `img/latencia-titulo.png`, `js/componentes/cabecera.js`, `css/componentes/cabecera.css`, `index.html`, `404.html`.
 - Comprobación: revisión de interfaz en 390, 768 y 1280 px, 0 fallas; rótulo visible en el navegador.
 - Cómo revertir: `git revert` de este registro.
+
+## 2026-12-06 · v4.11 · Sin el registro del 29 de octubre
+
+- Qué cambió: se quita el registro "Trabajo en clases" del 29 de octubre (solo texto, sin archivos). La bitácora queda con 25 registros.
+- Por qué: se pidió quitarlo, por no ser trabajo del proyecto LATENCIA.
+- Archivos: `datos/registros.json`.
+- Comprobación: el resto de los registros no cambió (el cambio son 15 líneas quitadas).
+- Cómo revertir: `git revert` de este registro.
