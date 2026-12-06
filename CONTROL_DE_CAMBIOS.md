@@ -89,3 +89,12 @@
 - Archivos: `datos/registros.json`, `medios/2026-10-22/` (eliminado).
 - Comprobación: revisión de interfaz en 390, 768 y 1280 px.
 - Cómo revertir: `git revert` de este registro.
+
+## 2026-12-06 · v4.7 · Primeros prototipos y documentos de concepto
+
+- Qué cambió: 2 de noviembre: cuatro prototipos (tubo de carne, cápsula de slime, mesa escutoide y tablero de percepción) con su ilustración y descripción, más la imagen del Matadero Franklin con piezas de colores. 19 de noviembre: dos textos con el contenido de los primeros documentos del qué, el porqué y el cómo, elaborados tras la reunión del 18 y 19 de noviembre.
+- Por qué: los prototipos se presentaron el 2 de noviembre y los documentos salieron de la reunión del 18 y 19 de noviembre.
+- Fuente: carpeta de prototipos (ilustraciones y explicaciones en PDF) y dos documentos de Word del proyecto. Los planos técnicos, los PDF y el código de Arduino no se incorporaron.
+- Archivos: `datos/registros.json`, `medios/2026-11-02/`.
+- Comprobación: revisión de interfaz en 390, 768 y 1280 px, 0 fallas; ninguna imagen rota en el navegador.
+- Cómo revertir: `git revert` de este registro.

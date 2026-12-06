@@ -252,6 +252,50 @@
       },
       {
         "tipo": "texto",
+        "contenido": "Otros prototipos presentados ese día: cuatro propuestas, cada una con ilustración, explicación y código para Arduino."
+      },
+      {
+        "tipo": "imagen",
+        "archivo": "2026-11-02/tubo.jpg",
+        "ancho": 1200,
+        "alto": 1600,
+        "alt": "Ilustración de un tubo transparente de doble pared con mangas rojas, y una persona dentro",
+        "leyenda": "Tubo de carne: tubo del tamaño de una persona, con doble pared transparente. Entre las paredes, mangas de plástico de colores mate se inflan con aire cuando alguien entra, detectado por un sensor de distancia."
+      },
+      {
+        "tipo": "imagen",
+        "archivo": "2026-11-02/capsula.jpg",
+        "ancho": 1600,
+        "alto": 1100,
+        "alt": "Ilustración de una cápsula transparente en la que entra una mano hasta una masa blanda",
+        "leyenda": "Cápsula de slime: cápsula de 40 cm hecha con dos tubos transparentes. La persona mete la mano y aprieta una masa blanda; las celdas de colores entre las paredes se inflan con aire."
+      },
+      {
+        "tipo": "imagen",
+        "archivo": "2026-11-02/mesa.jpg",
+        "ancho": 1600,
+        "alto": 1500,
+        "alt": "Ilustración de una mesa negra hecha de piezas hexagonales, con una mano pasando por encima",
+        "leyenda": "Mesa escutoide: mesa de 19 piezas que suben y bajan donde pasa la mano, medida con sensores de distancia."
+      },
+      {
+        "tipo": "imagen",
+        "archivo": "2026-11-02/tablero.jpg",
+        "ancho": 1600,
+        "alto": 1100,
+        "alt": "Ilustración de un tablero con discos de figuras de colores superpuestas y una persona frente a él",
+        "leyenda": "Tablero de percepción: 24 discos con figuras translúcidas de colores, superpuestas, que giran a la izquierda o a la derecha cuando alguien se mueve cerca. Juega con la proximidad y la semejanza, principios de la Gestalt."
+      },
+      {
+        "tipo": "imagen",
+        "archivo": "2026-11-02/letrero.jpg",
+        "ancho": 1280,
+        "alto": 720,
+        "alt": "Letras Matadero Franklin formadas por piezas de colores rojo, azul, amarillo y crema sobre una pared blanca",
+        "leyenda": "Imagen del Matadero Franklin con piezas de colores, presentada ese día."
+      },
+      {
+        "tipo": "texto",
         "contenido": "Se conversa sobre el interés del grupo por el biomaterial, que más adelante se descarta, y sobre una estructura más orgánica, centrada en el movimiento, que es lo común a todos los prototipos.\n\nPendientes para la clase siguiente: investigación de referentes y bibliografía, biomateriales, prototipado y croquis."
       }
     ]
@@ -568,6 +612,14 @@
       {
         "tipo": "texto",
         "contenido": "El proyecto pasa a llamarse MOORD. En los Países Bajos, moord se refiere al asesinato con premeditación y alevosía.\n\nQué: instalación artística interactiva, un órgano que genera incomodidad y morbo visual, lo que activa el acercamiento de las personas. Luces, música y movimiento reaccionan al acercamiento y al tacto.\n\nPor qué: explorar la relación entre arte, percepción, religión y lo visceral.\n\nReferentes: Julia Lohmann (biomaterial de algas con texturas traslúcidas que imitan pieles, cartílagos y membranas), Jana Sterbak (carne como material escultórico y textil) y Agi Haines (materialidad de la carne)."
+      },
+      {
+        "tipo": "texto",
+        "contenido": "Primeros documentos del qué, el porqué y el cómo del proyecto, elaborados tras la reunión del 18 y 19 de noviembre.\n\nDocumento de preguntas del equipo, con las respuestas ya acordadas (el proyecto aún se llama Visceral):\n\nQué: una máquina espiral de carne que funciona como representación del cuerpo; un objeto morboso e inquietante que invita a interactuar, con una exposición que evoca el cuerpo desnudo. No es un organismo vivo: es un cuerpo que la tecnología intenta mantener vivo, y que también intenta mantener viva a la religión y las creencias. Referente: el libro \"No tengo boca y debo gritar\". La idea central que debe mantenerse es la vida artificial. Indispensables: cables, circuito, tela, movimiento, luz y sonido.\n\nPor qué: una crítica a que la tecnología es el sostén de la vida actual y se ha vuelto una necesidad. Percepción, religión y lo visceral se unen en el cuerpo y en la materialidad expuesta (piel sintética). Lo religioso sale de los símbolos vistos en el Matadero Franklin y de la comunidad que hay en torno a la carne: la carne es algo muerto y el cuerpo algo con vida, así que mantener viva la carne la vuelve sagrada. Del matadero también se toma que es muy gráfico, que normaliza el corte de la carne y respeta mostrar su origen animal, y que el lugar funciona como un sistema vivo que inspiró la estructura. Se busca incomodidad y morbo para captar la atención y dejar una marca; tocar la obra refuerza esa incomodidad. Se diferencia de otras obras por sus materialidades y por no ser literal.\n\nDónde: se piensa en un mall, un museo, un hospital general o un consultorio; para el espacio de trabajo, una esquina o cuartito.\n\nDónde estamos: etapa de prototipado. Pruebas hechas: látex casero, biomaterial (que no se va a usar), telas y costuras, sangre falsa, alambre, sonido y conexiones. Faltan las luces y las pruebas de movimiento con servomotores. La mayor dificultad: el movimiento y el efecto de luz.\n\nLas secciones de experiencia, materialidad, cómo funciona, procesos, seguridad, visión de futuro, organización y evaluación quedaron como preguntas por responder."
+      },
+      {
+        "tipo": "texto",
+        "contenido": "Documento de desarrollo de MOORD, que ordena lo anterior:\n\nQué y por qué: instalación artística e interactiva con una estructura de apariencia cárnica, suspendida y conectada a un sistema tecnológico que simula actividad interna. Parte de la contradicción de una materia que parece viva pero depende de una máquina, para provocar preguntas sobre la relación entre la vida humana y la tecnología.\n\nCómo se plantea: pieza principal suspendida, de unos 90 x 50 cm como medida de referencia. Piel sintética de telas recicladas, con uniones y costuras, y un acabado tipo látex hecho con cola fría. Bajo la piel, mecanismos articulados con servomotores que la empujan desde dentro.\n\nRespuestas: movimiento mecánico, luz roja y sonido gutural. Secuencia en cuatro estados: reposo (movimiento lento), acercamiento (la luz sube y aparece el sonido), contacto (todo se acelera) y retorno gradual al reposo.\n\nSistema: sensor ultrasónico para la distancia, sensores de luz LDR, placa ESP32 y un sintetizador virtual que recibe MIDI. El movimiento se controlaría con Arduino UNO o con la ESP32.\n\nDecisiones abiertas: cómo distinguir el contacto físico del simple acercamiento, número y alimentación de los servomotores, rango de detección, calibración de las LDR, comportamiento con varias personas y lugar, presupuesto y calendario de la exhibición."
       }
     ]
   },
