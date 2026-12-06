@@ -1,0 +1,8 @@
+{
+  "name": "latencia-bitacora",
+  "private": true,
+  "scripts": {
+    "local": "python3 -m http.server 8170",
+    "formato": "prettier --write ."
+  }
+}

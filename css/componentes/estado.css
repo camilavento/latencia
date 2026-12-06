@@ -1,0 +1,39 @@
+.estado {
+  max-width: var(--ancho-texto);
+  padding-block: var(--e-5);
+}
+
+.estado__titulo {
+  font-family: var(--serif);
+  font-size: var(--t-registro);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.estado__texto {
+  margin-top: var(--e-2);
+  color: var(--texto-suave);
+}
+
+.estado__boton {
+  margin-top: var(--e-3);
+  min-height: 44px;
+  padding: 0 var(--e-3);
+  border: 1px solid var(--oro);
+  border-radius: var(--radio);
+  background: transparent;
+  color: var(--texto);
+  font: inherit;
+  cursor: pointer;
+}
+
+.estado__boton:hover {
+  background: var(--oro);
+  color: var(--negro);
+}
+
+.estado__boton:focus-visible {
+  outline: none;
+  border-color: var(--acento);
+  background: rgb(255 180 106 / 0.16);
+}
