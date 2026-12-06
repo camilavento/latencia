@@ -47,3 +47,11 @@
 - Archivos: `datos/registros.json`.
 - Comprobación: lectura del registro en el navegador.
 - Cómo revertir: `git revert` de este registro.
+
+## 2026-12-06 · v4.2 · Registro del 19 de octubre
+
+- Qué cambió: registro nuevo del 19 de octubre, "Conformación del grupo". Total: 26 registros.
+- Por qué: el lunes 19 de octubre se conformó el grupo en el aula de clases.
+- Archivos: `datos/registros.json`.
+- Comprobación: lectura del registro en el navegador.
+- Cómo revertir: `git revert` de este registro.

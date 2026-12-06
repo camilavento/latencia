@@ -1,5 +1,16 @@
 [
   {
+    "id": "2026-10-19",
+    "fecha": "2026-10-19",
+    "titulo": "Conformación del grupo",
+    "bloques": [
+      {
+        "tipo": "texto",
+        "contenido": "Se conforma el grupo de trabajo en el aula de clases."
+      }
+    ]
+  },
+  {
     "id": "2026-10-20",
     "fecha": "2026-10-20",
     "titulo": "Creación del grupo de WhatsApp",
