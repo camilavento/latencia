@@ -7,10 +7,6 @@
       {
         "tipo": "texto",
         "contenido": "Se conforma el grupo de trabajo en el aula de clases."
-      },
-      {
-        "tipo": "texto",
-        "contenido": "Clase en línea: Lo plausible. Cómo diseñar una revolución. Se revisan el proyecto Cybersyn, a Gui Bonsiepe y el estudio de Ulm.\n\nDiseño especulativo: pensar el porqué antes del cómo y abrir el debate sobre el futuro que se quiere. En el siglo XX se soñaba con utopías; hoy se espera. El diseñador actúa como mediador entre el producto y las personas, y pone problemas sobre la mesa.\n\nCono de futuros: posible (científicamente posible), plausible (lo que podría pasar), probable (lo que pasa si nadie cambia) y preferible (lo deseado: ¿para quién y quién lo decide?).\n\nReglas de un buen escenario \"what if\": científicamente posible, con un camino desde hoy y que provoque sin moralizar.\n\nCaso: un país que intenta diseñar su futuro. Después de la guerra fría llega el modelo neoliberal; el diseño se usa como política (acceso a música, lectura, juguetes, cunas, desnutrición infantil) y el proyecto se interrumpe con el golpe de 1973."
       }
     ]
   },
@@ -33,30 +29,6 @@
       {
         "tipo": "texto",
         "contenido": "Se fija la salida de campo al Matadero Franklin para el domingo 25 de octubre, a las 11:00.\n\nEncargo para el lunes 26 de octubre: concepto, investigación de campo, revisión bibliográfica y definición de usuario. Se monta a las 9:30, con un objeto indicial y un papelógrafo de al menos un pliego."
-      },
-      {
-        "tipo": "texto",
-        "contenido": "Clase de metodología y proceso proyectual.\n\nProblemática: lo que no se puede describir por completo por su complejidad. Problema: una parte definible que vive dentro de la problemática y sirve de brújula. Los wicked problems solo se abordan por partes; Kees Dorst (2015) propone enmarcar los problemas con distintos objetivos y enfoques.\n\nLógica de la investigación: situación, problema, pregunta de investigación, objetivos e investigación bibliográfica y situada.\n\nMétodos de recolección de datos: encuestas cuantitativas (numéricas y objetivas), encuestas cualitativas (palabras y vivencias, para responder por qué y cómo) y mapeo conductual (cómo y dónde se mueven las personas).\n\nDibujar también es pensar. Qué documentar: referentes, hipótesis, pruebas, errores y decisiones; la regla es documentar todo lo que genere conocimiento.\n\nControl de versiones con versionado semántico MAJOR.MINOR.PATCH: una versión nueva debe poder explicar qué cambió."
-      },
-      {
-        "tipo": "galeria",
-        "imagenes": [
-          {
-            "archivo": "2026-10-22/cono-futuros.jpg",
-            "miniatura": "2026-10-22/cono-futuros-m.jpg",
-            "ancho": 686,
-            "alto": 606,
-            "alt": "Pizarra con el cono de futuros: plausible, probable, posible y preferible, y las palabras debate, conversación y preguntas"
-          },
-          {
-            "archivo": "2026-10-22/git-github.jpg",
-            "miniatura": "2026-10-22/git-github-m.jpg",
-            "ancho": 1006,
-            "alto": 566,
-            "alt": "Proyección de una diapositiva sobre Git y GitHub"
-          }
-        ],
-        "leyenda": "Pizarra de la clase y presentación sobre Git y GitHub."
       }
     ]
   },
@@ -234,7 +206,7 @@
       },
       {
         "tipo": "texto",
-        "contenido": "Clase de sensores, interfaz y crítica tecnológica.\n\nUn sensor detecta una magnitud física o un cambio del entorno mediante transducción y lo traduce a señales que entiende la placa. Siempre se diagrama el funcionamiento del proyecto y su flujo de señales. Tipos vistos: ultrasonido (HC-SR04), PIR (infrarrojo pasivo, detecta cuerpos calientes) y FSR (resistencia sensible a la fuerza).\n\nCriterios para elegir un sensor: fenómeno a detectar, entorno, voltaje y alimentación, compatibilidad y tipo de salida (análoga o digital). Protocolos entre módulos: I2C, SPI y UART.\n\nCultura DIY: entender el circuito permite fabricar las propias herramientas. La interfaz es discurso: cómo se muestran los materiales y los sensores forma parte del mensaje. Referentes: Tim Hawkinson y Thomas Hirschhorn (Gramsci Monument).\n\nCrítica tecnológica (Eric Sadin): la libertad individual y la autonomía frente a la dependencia tecnológica, la promesa incumplida del progreso y la comunidad frente al individualismo, con las redes sociales como motor de la atomización.\n\nPara el lunes: traer el prototipo n.° 1 del proyecto y el encargo de la comunidad."
+        "contenido": "Para el lunes: traer el prototipo n.° 1 del proyecto y el encargo de la comunidad."
       }
     ]
   },
@@ -295,7 +267,7 @@
       },
       {
         "tipo": "texto",
-        "contenido": "Clase: la era del individuo tirano. La experiencia individual deja de dialogar con una realidad colectiva y se vuelve la medida de todo; lo personal se publica, la opinión busca reconocimiento y el algoritmo arma la propia comunidad. Pregunta de cierre: cómo construir un mundo común, de forma propositiva y plausible.\n\nComentarios al proyecto: retroalimentación por parte de la misma obra, dicotomía entre lo material y lo intangible, y una obra que ofrezca algo.\n\nSistema: sintetizador con ruido armónico y cultural; movimiento por definir (servomotores, aire comprimido o sistema de armónica); luz con LED WS2812B en degradado, con un color que aumenta a medida que alguien se acerca."
+        "contenido": "Comentarios al proyecto: retroalimentación por parte de la misma obra, dicotomía entre lo material y lo intangible, y una obra que ofrezca algo.\n\nSistema: sintetizador con ruido armónico y cultural; movimiento por definir (servomotores, aire comprimido o sistema de armónica); luz con LED WS2812B en degradado, con un color que aumenta a medida que alguien se acerca."
       },
       {
         "tipo": "galeria",

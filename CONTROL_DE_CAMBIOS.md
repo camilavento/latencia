@@ -81,3 +81,11 @@
 - Archivos: `datos/registros.json`, `medios/`.
 - Comprobación: revisión de interfaz en 390, 768 y 1280 px, 0 fallas; ninguna imagen rota en el navegador.
 - Cómo revertir: `git revert` de este registro.
+
+## 2026-12-06 · v4.6 · Solo contenido del trabajo
+
+- Qué cambió: se quitan los apuntes de clase que no tratan del proyecto (19 oct, 22 oct con su pizarra y la diapositiva de Git y GitHub, y 29 oct y 5 nov en lo teórico). Se conservan la lámina del 26 oct, la descripción y el video del prototipo del 2 nov, y los comentarios, el sistema y los bocetos del 5 nov. El 29 oct queda con el pendiente para el lunes.
+- Por qué: la bitácora lleva solo lo relacionado con el trabajo.
+- Archivos: `datos/registros.json`, `medios/2026-10-22/` (eliminado).
+- Comprobación: revisión de interfaz en 390, 768 y 1280 px.
+- Cómo revertir: `git revert` de este registro.
