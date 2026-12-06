@@ -106,3 +106,19 @@
 - Archivos: `datos/registros.json`, `medios/2026-12-05/cables-azules.jpg`.
 - Comprobación: revisión de interfaz en 390, 768 y 1280 px.
 - Cómo revertir: `git revert` de este registro.
+
+## 2026-12-06 · v4.9 · Textos sin dos puntos ni punto y coma
+
+- Qué cambió: todos los textos, leyendas y descripciones de imagen de los 26 registros se reescriben en prosa corrida, explicativa y cercana, sin los signos de dos puntos ni punto y coma. Lo mismo en el aviso de la vista de ejemplo.
+- Por qué: se pidió una escritura de corrido, humana y fácil de leer, sin esos caracteres.
+- Archivos: `datos/registros.json`, `js/componentes/cabecera.js`, `js/main.js` (versión de caché).
+- Comprobación: búsqueda automática sin ninguno de los dos signos en los textos; revisión de interfaz en 390, 768 y 1280 px, 0 fallas.
+- Cómo revertir: `git revert` de este registro.
+
+## 2026-12-06 · v4.10 · Título con el rótulo del PPT
+
+- Qué cambió: el título de la cabecera usa el rótulo LATENCIA tomado de la portada del PPT de Canva, como imagen transparente en crema. Títulos en Anton, texto en Work Sans y fondo de tela roja con velo vino se mantienen, ya coincidían con el diseño.
+- Por qué: se pidió tomar del diseño de Canva la estética de tipografías y fondos.
+- Archivos: `img/latencia-titulo.png`, `js/componentes/cabecera.js`, `css/componentes/cabecera.css`, `index.html`, `404.html`.
+- Comprobación: revisión de interfaz en 390, 768 y 1280 px, 0 fallas; rótulo visible en el navegador.
+- Cómo revertir: `git revert` de este registro.

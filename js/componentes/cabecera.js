@@ -14,13 +14,18 @@ export function render(contenedor, { registros, esEjemplo }) {
   const textoResumen = resumen(registros);
   contenedor.replaceChildren(
     crear("div", { clase: "cabecera__interior" }, [
-      crear("h1", { clase: "cabecera__titulo", texto: "LATENCIA" }),
+      crear("h1", { clase: "cabecera__titulo" }, [
+        crear("img", {
+          clase: "cabecera__rotulo",
+          atributos: { src: "img/latencia-titulo.png", alt: "LATENCIA", width: 900, height: 134 },
+        }),
+      ]),
       crear("p", { clase: "cabecera__bajada", texto: "Bitácora de proyecto" }),
       textoResumen && crear("p", { clase: "cabecera__resumen", texto: textoResumen }),
       esEjemplo &&
         crear("p", {
           clase: "cabecera__aviso",
-          texto: "Vista de ejemplo: muestra cómo se ve cada tipo de contenido.",
+          texto: "Vista de ejemplo. Muestra cómo se ve cada tipo de contenido.",
         }),
     ]),
   );

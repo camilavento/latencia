@@ -1,5 +1,5 @@
 import { cargarRegistros } from "./servicios/registros.js";
-import { render as renderCabecera } from "./componentes/cabecera.js";
+import { render as renderCabecera } from "./componentes/cabecera.js?v=7";
 import { render as renderRegistros } from "./componentes/registro.js";
 import { render as renderEstado } from "./componentes/estado.js";
 

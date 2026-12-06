@@ -28,7 +28,7 @@
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Se fija la salida de campo al Matadero Franklin para el domingo 25 de octubre, a las 11:00.\n\nEncargo para el lunes 26 de octubre: concepto, investigación de campo, revisión bibliográfica y definición de usuario. Se monta a las 9:30, con un objeto indicial y un papelógrafo de al menos un pliego."
+        "contenido": "El grupo acuerda salir a terreno al Matadero Franklin el domingo 25 de octubre, a las 11 horas.\n\nPara el lunes 26 de octubre queda encargado el trabajo sobre el concepto, la investigación de campo, la revisión bibliográfica y la definición del usuario. La entrega se monta a las 9 y media de la mañana, con un objeto indicial y un papelógrafo de al menos un pliego."
       }
     ]
   },
@@ -137,7 +137,7 @@
         "poster": "2026-10-25/carros.jpg",
         "ancho": 720,
         "alto": 1280,
-        "alt": "Video: carros con carne en un pasillo del matadero",
+        "alt": "Video de carros con carne en un pasillo del matadero",
         "leyenda": "Traslado de carne en carros."
       },
       {
@@ -146,7 +146,7 @@
         "poster": "2026-10-25/flores.jpg",
         "ancho": 720,
         "alto": 1280,
-        "alt": "Video: puesto de flores del matadero",
+        "alt": "Video del puesto de flores del matadero",
         "leyenda": "Puesto de flores."
       }
     ]
@@ -158,7 +158,7 @@
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Entrega de la lámina (papelógrafo) con la recopilación de conceptos, imágenes e información del matadero, armada con las fotos impresas de la visita.\n\nObservaciones: destacan el rojo, el azul y el amarillo, con algo de verde. En el techo hay un gran sistema de cables. Multicultura."
+        "contenido": "Se entrega la lámina, un papelógrafo con la recopilación de conceptos, imágenes e información del matadero, armado con las fotos impresas de la visita.\n\nEn las observaciones destacan el rojo, el azul y el amarillo, con un poco de verde. En el techo hay un gran sistema de cables, y el lugar tiene un carácter multicultural."
       },
       {
         "tipo": "imagen",
@@ -191,7 +191,7 @@
       },
       {
         "tipo": "texto",
-        "contenido": "Conceptos\n\nKinesis: los colores diferencian a cada vendedor, que se identifica sin necesidad de ver qué vende. Diferenciadores entre rubros.\n\nEspacio: se comporta como un sistema desde dentro. Es el espacio mismo el que cobra vida y se navega dentro de él; a través de sus pasillos, es como si el espacio fuera un cuerpo.\n\nPatriotismo: la carne es una característica y un platillo presente en la nacionalidad del chileno. Orgullo de vender carne.\n\nHombría: hombres que se jactan de su fuerza, de manera performativa. Imagen de hombre fuerte.\n\nCultural: espacio que recopila conocimientos, creencias y cultura en relación con la carne. También el extranjero tiene su espacio dentro del mercado, lo que crea un espacio multicultural.\n\nReligioso: \"Primero Dios, después el Matadero\". Referencias religiosas y presencia de la religión dentro del matadero.\n\nDesde la visión del arte: cada integrante crea un prototipo a partir de estos conceptos, para luego crear un cadáver exquisito."
+        "contenido": "Conceptos\n\nKinesis. Los colores diferencian a cada vendedor, que se identifica sin necesidad de mostrar qué vende. Así, el color funciona como señal entre los distintos rubros.\n\nEspacio. El lugar se comporta como un sistema visto desde dentro. Es el propio espacio el que cobra vida y las personas navegan dentro de él. Al recorrer sus pasillos, es como si el espacio fuera un cuerpo.\n\nPatriotismo. La carne es un producto y un platillo muy presente en la identidad chilena, y se nota el orgullo de venderla.\n\nHombría. Los hombres se jactan de su fuerza de manera performativa y proyectan la imagen del hombre fuerte.\n\nCultural. Es un espacio que recoge conocimientos, creencias y cultura en torno a la carne. También las personas extranjeras tienen su lugar dentro del mercado, lo que lo vuelve un espacio multicultural.\n\nReligioso. Aparece en frases como \"Primero Dios, después el Matadero\" y en las referencias religiosas presentes en todo el lugar.\n\nDesde la mirada del arte, cada integrante crea un prototipo a partir de estos conceptos para luego armar un cadáver exquisito."
       }
     ]
   },
@@ -202,11 +202,11 @@
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Proyecto pensado para la comunidad universitaria: un espacio de intercambio en el que los estudiantes pueden dejar sus bienes para que otros los tomen según su necesidad.\n\nEspacio creado a base de madera, cableado, papel y materiales reciclables. Espacio con límites: si no funciona, es parte de la limitación; si funciona, es parte del trueque.\n\nObjetivo: promover el compañerismo mediante el intercambio de materiales, con foco en el estudiantado universitario.\n\nConceptos: cultura (intercambio cultural basado en la tecnología) y espacio (se manipula el espacio para la manipulación de las personas en él)."
+        "contenido": "Es un proyecto pensado para la comunidad universitaria, un espacio de intercambio donde los estudiantes pueden dejar sus bienes para que otros los tomen según su necesidad.\n\nEl espacio se construye con madera, cableado, papel y materiales reciclables, y tiene límites. Si no funciona, eso forma parte de la limitación, y si funciona, forma parte del trueque.\n\nSu objetivo es promover el compañerismo mediante el intercambio de materiales, con foco en el estudiantado universitario.\n\nLos conceptos de trabajo son la cultura, entendida como un intercambio cultural basado en la tecnología, y el espacio, que se manipula para influir en las personas que están en él."
       },
       {
         "tipo": "texto",
-        "contenido": "Para el lunes: traer el prototipo n.° 1 del proyecto y el encargo de la comunidad."
+        "contenido": "Para el lunes hay que traer el prototipo n.° 1 del proyecto y el encargo de la comunidad."
       }
     ]
   },
@@ -217,7 +217,7 @@
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Presentación de los prototipos individuales para definir qué se va a hacer. Se concluye que el proyecto final debe tener movimiento, sin definir todavía de qué tipo. También se hacen bocetos de movimiento.\n\nPrototipo 1: conceptos de fuerza y masculinidad, representados por un servomotor que sostiene el peso de un hueso. Funciona con una LDR: el cambio de luz cambia el ángulo del servo. De sistema y masculinidad salen conceptos como equilibrio, ángulo, levantar y fuerza.\n\nEl prototipo retrata el trabajo sistemático de cargar, inspirado en la performance de los carniceros cuando cargan lomos de carne y se jactan de su fuerza y su masculinidad. De los conceptos de sistema y masculinidad se llega a carga, balanceo, equilibrio, fuerza y resistencia."
+        "contenido": "Se presentan los prototipos individuales para definir qué se va a hacer. El grupo concluye que el proyecto final debe tener movimiento, aunque todavía no define de qué tipo, y se hacen algunos bocetos de movimiento.\n\nEl prototipo 1 trabaja los conceptos de fuerza y masculinidad con un servomotor que sostiene el peso de un hueso. Funciona con una LDR, de modo que el cambio de luz cambia el ángulo del servo. De los conceptos de sistema y masculinidad salen ideas como equilibrio, ángulo, levantar y fuerza.\n\nEl prototipo retrata el trabajo sistemático de cargar, inspirado en la performance de los carniceros cuando cargan lomos de carne y se jactan de su fuerza y su masculinidad. De ahí se llega también a la carga, el balanceo y la resistencia."
       },
       {
         "tipo": "imagen",
@@ -232,7 +232,7 @@
         "poster": "2026-11-02/protoboard.jpg",
         "ancho": 720,
         "alto": 1280,
-        "alt": "Video: mano girando un potenciómetro en una protoboard con una placa y cables",
+        "alt": "Video de una mano girando un potenciómetro en una protoboard con una placa y cables",
         "leyenda": "Prueba en la protoboard."
       },
       {
@@ -252,7 +252,7 @@
       },
       {
         "tipo": "texto",
-        "contenido": "Otros prototipos presentados ese día: cuatro propuestas, cada una con ilustración, explicación y código para Arduino."
+        "contenido": "Estos son otros prototipos presentados ese día. Fueron cuatro propuestas, cada una con su ilustración, su explicación y su código para Arduino."
       },
       {
         "tipo": "imagen",
@@ -260,7 +260,7 @@
         "ancho": 1200,
         "alto": 1600,
         "alt": "Ilustración de un tubo transparente de doble pared con mangas rojas, y una persona dentro",
-        "leyenda": "Tubo de carne: tubo del tamaño de una persona, con doble pared transparente. Entre las paredes, mangas de plástico de colores mate se inflan con aire cuando alguien entra, detectado por un sensor de distancia."
+        "leyenda": "Tubo de carne. Es un tubo del tamaño de una persona, con doble pared transparente. Entre las paredes hay mangas de plástico de colores mate que se inflan con aire cuando alguien entra, detectado por un sensor de distancia."
       },
       {
         "tipo": "imagen",
@@ -268,7 +268,7 @@
         "ancho": 1600,
         "alto": 1100,
         "alt": "Ilustración de una cápsula transparente en la que entra una mano hasta una masa blanda",
-        "leyenda": "Cápsula de slime: cápsula de 40 cm hecha con dos tubos transparentes. La persona mete la mano y aprieta una masa blanda; las celdas de colores entre las paredes se inflan con aire."
+        "leyenda": "Cápsula de slime. Mide 40 cm y está hecha con dos tubos transparentes. La persona mete la mano y aprieta una masa blanda, y entonces las celdas de colores entre las paredes se inflan con aire."
       },
       {
         "tipo": "imagen",
@@ -276,7 +276,7 @@
         "ancho": 1600,
         "alto": 1500,
         "alt": "Ilustración de una mesa negra hecha de piezas hexagonales, con una mano pasando por encima",
-        "leyenda": "Mesa escutoide: mesa de 19 piezas que suben y bajan donde pasa la mano, medida con sensores de distancia."
+        "leyenda": "Mesa escutoide. Está hecha de 19 piezas que suben y bajan justo donde pasa la mano, medida con sensores de distancia."
       },
       {
         "tipo": "imagen",
@@ -284,7 +284,7 @@
         "ancho": 1600,
         "alto": 1100,
         "alt": "Ilustración de un tablero con discos de figuras de colores superpuestas y una persona frente a él",
-        "leyenda": "Tablero de percepción: 24 discos con figuras translúcidas de colores, superpuestas, que giran a la izquierda o a la derecha cuando alguien se mueve cerca. Juega con la proximidad y la semejanza, principios de la Gestalt."
+        "leyenda": "Tablero de percepción. Tiene 24 discos con figuras translúcidas de colores, superpuestas, que giran a la izquierda o a la derecha cuando alguien se mueve cerca. Juega con la proximidad y la semejanza, dos principios de la Gestalt."
       },
       {
         "tipo": "imagen",
@@ -296,7 +296,7 @@
       },
       {
         "tipo": "texto",
-        "contenido": "Se conversa sobre el interés del grupo por el biomaterial, que más adelante se descarta, y sobre una estructura más orgánica, centrada en el movimiento, que es lo común a todos los prototipos.\n\nPendientes para la clase siguiente: investigación de referentes y bibliografía, biomateriales, prototipado y croquis."
+        "contenido": "En la conversación del grupo aparece el interés por el biomaterial, que más adelante se descarta, y por una estructura más orgánica y centrada en el movimiento, que es lo que tienen en común todos los prototipos.\n\nPara la clase siguiente quedan pendientes la investigación de referentes y bibliografía, los biomateriales, el prototipado y los croquis."
       }
     ]
   },
@@ -311,7 +311,7 @@
       },
       {
         "tipo": "texto",
-        "contenido": "Comentarios al proyecto: retroalimentación por parte de la misma obra, dicotomía entre lo material y lo intangible, y una obra que ofrezca algo.\n\nSistema: sintetizador con ruido armónico y cultural; movimiento por definir (servomotores, aire comprimido o sistema de armónica); luz con LED WS2812B en degradado, con un color que aumenta a medida que alguien se acerca."
+        "contenido": "En los comentarios al proyecto aparecen tres ideas. La propia obra debe dar retroalimentación, hay una dicotomía entre lo material y lo intangible, y debe ser una obra que ofrezca algo.\n\nEl sistema se plantea con un sintetizador de ruido armónico y cultural. El movimiento queda por definir entre servomotores, aire comprimido o un sistema de armónica. La luz sería con LED WS2812B en degradado, con un color que aumenta a medida que alguien se acerca."
       },
       {
         "tipo": "galeria",
@@ -321,7 +321,7 @@
             "miniatura": "2026-11-05/boceto-sistema-m.jpg",
             "ancho": 398,
             "alto": 606,
-            "alt": "Boceto de entradas y salidas: sonido, movimiento, luz con WS2812B, pantalla, esqueleto facial y piel, y una web por WiFi"
+            "alt": "Boceto de entradas y salidas, con sonido, movimiento, luz con WS2812B, pantalla, esqueleto facial y piel, y una web por WiFi"
           },
           {
             "archivo": "2026-11-05/boceto-pieza.jpg",
@@ -342,14 +342,14 @@
             "miniatura": "2026-11-05/boceto-esp32-m.jpg",
             "ancho": 810,
             "alto": 606,
-            "alt": "Notas con las entradas del ESP32: tacto, LDR y luz con LED"
+            "alt": "Notas con las entradas del ESP32, que son tacto, LDR y luz con LED"
           },
           {
             "archivo": "2026-11-05/boceto-estados.jpg",
             "miniatura": "2026-11-05/boceto-estados-m.jpg",
             "ancho": 1006,
             "alto": 463,
-            "alt": "Boceto de tres estados: reposo, acercamiento e interacción final"
+            "alt": "Boceto de tres estados, que son reposo, acercamiento e interacción final"
           }
         ],
         "leyenda": "Bocetos y comentarios."
@@ -363,7 +363,7 @@
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Se entrega un avance tecnológico: las luces ya funcionan junto con el sonido."
+        "contenido": "Se entrega un avance tecnológico más elevado, y las luces ya funcionan junto con el sonido."
       }
     ]
   },
@@ -374,7 +374,7 @@
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Se entrega un prototipo de látex y se practican diversas técnicas de cosido en látex.\n\nSe decide no trabajar con biomaterial y enfocarse en el látex y en distintos tipos de costura sobre diversas telas.\n\nSe piensa cómo implementar el movimiento: la pieza debe latir. La forma se imagina como una especie de esfera y se toma como guía el corazón, pero durante la clase se decide que lo más probable es una forma más orgánica y distinta a la de un corazón."
+        "contenido": "Se entrega un prototipo de látex y se practican distintas técnicas de cosido sobre látex.\n\nEl grupo decide no trabajar con biomaterial y enfocarse en el látex y en diversos tipos de costura sobre distintas telas.\n\nTambién se piensa cómo implementar el movimiento, porque la pieza debe latir. Se imagina una especie de esfera y se toma como guía la forma del corazón, pero durante la clase se concluye que lo más probable es una forma más orgánica y distinta a la de un corazón."
       }
     ]
   },
@@ -385,7 +385,7 @@
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Ideas para el movimiento: una bomba de aire con válvulas y un sistema tipo acordeón. Se hacen más bocetos y se llega al boceto que hoy guía cómo se quiere que se vea la pieza.\n\nTrabajo en clase con telas, hilo rojo y látex. El sensor de proximidad ya está comprado.\n\nReferente entregado por los profesores: Janelle Choi.\n\nEncargo: infograma y flujograma en un pliego."
+        "contenido": "Surgen ideas para el movimiento, como una bomba de aire con válvulas o un sistema tipo acordeón. Se hacen más bocetos y se llega al que hoy guía cómo se quiere que se vea la pieza.\n\nEn clase se trabaja con telas, hilo rojo y látex, y el sensor de proximidad ya está comprado. Los profesores entregan como referente a Janelle Choi.\n\nEl encargo siguiente es un infograma y un flujograma en un pliego."
       },
       {
         "tipo": "galeria",
@@ -485,7 +485,7 @@
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Se entrega el flujograma de funcionamiento, impreso en un pliego. En esta etapa el proyecto se llama Visceral. Los profesores señalan que faltan detalles sobre el qué, el por qué y el cómo: el proyecto va bien encaminado, pero atrasado.\n\nPara esta fecha se pide que cada parte funcione por separado: telas y mezclas, movimiento, luces y audio.\n\nEse mismo día se decide hacer una estructura con alambre reutilizado, de unos 6 a 8 mm de grosor. Con soldadura y dobleces se arma la primera base, una especie de óvalo en tres dimensiones."
+        "contenido": "Se entrega el flujograma de funcionamiento, impreso en un pliego. En esta etapa el proyecto se llama Visceral. Los profesores señalan que aún faltan detalles sobre el qué, el por qué y el cómo, y que el proyecto va bien encaminado pero atrasado.\n\nPara esta fecha se pide que cada parte funcione por separado, es decir, las telas y mezclas, el movimiento, las luces y el audio.\n\nEse mismo día se decide hacer una estructura con alambre reutilizado, de unos 6 a 8 mm de grosor. Con soldadura y dobleces se arma la primera base, una especie de óvalo en tres dimensiones."
       },
       {
         "tipo": "imagen",
@@ -556,7 +556,7 @@
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Se compran dos telas, 2 metros en total: una roja, tipo satín, y una beige, de panties."
+        "contenido": "Se compran dos telas, 2 metros en total. Una es roja, tipo satín, y la otra es beige, de panties."
       },
       {
         "tipo": "imagen",
@@ -574,7 +574,7 @@
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Jornada de trabajo directo en el prototipo: se compra alambre y se da forma a la estructura. Primera prueba de cubierta con tela.\n\nPruebas con el satín: se quema y se le aplica calor para ver cómo reacciona."
+        "contenido": "Es una jornada de trabajo directo en el prototipo. Se compra alambre, se da forma a la estructura y se hace una primera prueba de cubierta con tela.\n\nTambién se prueba el satín quemándolo y aplicándole calor para ver cómo reacciona."
       },
       {
         "tipo": "galeria",
@@ -611,15 +611,15 @@
       },
       {
         "tipo": "texto",
-        "contenido": "El proyecto pasa a llamarse MOORD. En los Países Bajos, moord se refiere al asesinato con premeditación y alevosía.\n\nQué: instalación artística interactiva, un órgano que genera incomodidad y morbo visual, lo que activa el acercamiento de las personas. Luces, música y movimiento reaccionan al acercamiento y al tacto.\n\nPor qué: explorar la relación entre arte, percepción, religión y lo visceral.\n\nReferentes: Julia Lohmann (biomaterial de algas con texturas traslúcidas que imitan pieles, cartílagos y membranas), Jana Sterbak (carne como material escultórico y textil) y Agi Haines (materialidad de la carne)."
+        "contenido": "El proyecto pasa a llamarse MOORD. En los Países Bajos, moord se refiere al asesinato con premeditación y alevosía.\n\nEs una instalación artística interactiva, un órgano que genera incomodidad y morbo visual, lo que activa el acercamiento de las personas. Las luces, la música y el movimiento reaccionan al acercamiento y al tacto.\n\nLa idea es explorar la relación entre arte, percepción, religión y lo visceral.\n\nComo referentes están Julia Lohmann, con su biomaterial de algas de texturas traslúcidas que imitan pieles, cartílagos y membranas, Jana Sterbak, que usa la carne como material escultórico y textil, y Agi Haines, que trabaja la materialidad de la carne."
       },
       {
         "tipo": "texto",
-        "contenido": "Primeros documentos del qué, el porqué y el cómo del proyecto, elaborados tras la reunión del 18 y 19 de noviembre.\n\nDocumento de preguntas del equipo, con las respuestas ya acordadas (el proyecto aún se llama Visceral):\n\nQué: una máquina espiral de carne que funciona como representación del cuerpo; un objeto morboso e inquietante que invita a interactuar, con una exposición que evoca el cuerpo desnudo. No es un organismo vivo: es un cuerpo que la tecnología intenta mantener vivo, y que también intenta mantener viva a la religión y las creencias. Referente: el libro \"No tengo boca y debo gritar\". La idea central que debe mantenerse es la vida artificial. Indispensables: cables, circuito, tela, movimiento, luz y sonido.\n\nPor qué: una crítica a que la tecnología es el sostén de la vida actual y se ha vuelto una necesidad. Percepción, religión y lo visceral se unen en el cuerpo y en la materialidad expuesta (piel sintética). Lo religioso sale de los símbolos vistos en el Matadero Franklin y de la comunidad que hay en torno a la carne: la carne es algo muerto y el cuerpo algo con vida, así que mantener viva la carne la vuelve sagrada. Del matadero también se toma que es muy gráfico, que normaliza el corte de la carne y respeta mostrar su origen animal, y que el lugar funciona como un sistema vivo que inspiró la estructura. Se busca incomodidad y morbo para captar la atención y dejar una marca; tocar la obra refuerza esa incomodidad. Se diferencia de otras obras por sus materialidades y por no ser literal.\n\nDónde: se piensa en un mall, un museo, un hospital general o un consultorio; para el espacio de trabajo, una esquina o cuartito.\n\nDónde estamos: etapa de prototipado. Pruebas hechas: látex casero, biomaterial (que no se va a usar), telas y costuras, sangre falsa, alambre, sonido y conexiones. Faltan las luces y las pruebas de movimiento con servomotores. La mayor dificultad: el movimiento y el efecto de luz.\n\nLas secciones de experiencia, materialidad, cómo funciona, procesos, seguridad, visión de futuro, organización y evaluación quedaron como preguntas por responder."
+        "contenido": "Estos son los primeros documentos del qué, el porqué y el cómo del proyecto, elaborados después de la reunión del 18 y 19 de noviembre.\n\nEl primero es un documento de preguntas del equipo, con las respuestas ya acordadas. En ese momento el proyecto todavía se llama Visceral.\n\nSobre qué es, el grupo lo define como una máquina espiral de carne que representa el cuerpo. Es un objeto morboso e inquietante que invita a interactuar, con una exposición que evoca el cuerpo desnudo. No es un organismo vivo, sino un cuerpo que la tecnología intenta mantener vivo, igual que intenta mantener viva a la religión y las creencias. Su referente es el libro \"No tengo boca y debo gritar\". La idea central que debe mantenerse es la vida artificial, y los elementos indispensables son los cables, el circuito, la tela, el movimiento, la luz y el sonido.\n\nSobre por qué existe, nace de una crítica a que la tecnología sea el sostén de la vida actual y se haya vuelto una necesidad. La percepción, la religión y lo visceral se unen en el cuerpo y en la materialidad expuesta, que es una piel sintética. Lo religioso viene de los símbolos vistos en el Matadero Franklin y de la comunidad que se forma en torno a la carne. La carne es algo muerto y el cuerpo algo con vida, así que mantener viva la carne la vuelve sagrada. Del matadero también se toma que es muy gráfico, que normaliza el corte de la carne y respeta mostrar su origen animal, y que funciona como un sistema vivo que inspiró la estructura. Se busca generar incomodidad y morbo para captar la atención y dejar una marca, y tocar la obra refuerza esa incomodidad. Se diferencia de otras obras por sus materialidades y por no ser literal.\n\nSobre dónde se mostraría, se piensa en un mall, un museo, un hospital general o un consultorio. Para el espacio de trabajo, en una esquina o un cuartito.\n\nSobre dónde está el proyecto ahora, se encuentra en etapa de prototipado. Ya se probaron el látex casero, el biomaterial (que no se va a usar), las telas y costuras, la sangre falsa, el alambre, el sonido y las conexiones. Faltan las luces y las pruebas de movimiento con servomotores, y la mayor dificultad es el movimiento y el efecto de luz.\n\nLas secciones de experiencia, materialidad, funcionamiento, procesos, seguridad, visión de futuro, organización y evaluación quedaron como preguntas por responder."
       },
       {
         "tipo": "texto",
-        "contenido": "Documento de desarrollo de MOORD, que ordena lo anterior:\n\nQué y por qué: instalación artística e interactiva con una estructura de apariencia cárnica, suspendida y conectada a un sistema tecnológico que simula actividad interna. Parte de la contradicción de una materia que parece viva pero depende de una máquina, para provocar preguntas sobre la relación entre la vida humana y la tecnología.\n\nCómo se plantea: pieza principal suspendida, de unos 90 x 50 cm como medida de referencia. Piel sintética de telas recicladas, con uniones y costuras, y un acabado tipo látex hecho con cola fría. Bajo la piel, mecanismos articulados con servomotores que la empujan desde dentro.\n\nRespuestas: movimiento mecánico, luz roja y sonido gutural. Secuencia en cuatro estados: reposo (movimiento lento), acercamiento (la luz sube y aparece el sonido), contacto (todo se acelera) y retorno gradual al reposo.\n\nSistema: sensor ultrasónico para la distancia, sensores de luz LDR, placa ESP32 y un sintetizador virtual que recibe MIDI. El movimiento se controlaría con Arduino UNO o con la ESP32.\n\nDecisiones abiertas: cómo distinguir el contacto físico del simple acercamiento, número y alimentación de los servomotores, rango de detección, calibración de las LDR, comportamiento con varias personas y lugar, presupuesto y calendario de la exhibición."
+        "contenido": "El segundo es el documento de desarrollo de MOORD, que ordena lo anterior.\n\nPlantea una instalación artística e interactiva con una estructura de apariencia cárnica, suspendida y conectada a un sistema tecnológico que simula actividad interna. Parte de la contradicción de una materia que parece viva pero depende de una máquina, para provocar preguntas sobre la relación entre la vida humana y la tecnología.\n\nLa pieza principal estaría suspendida y mediría unos 90 x 50 cm, como medida de referencia. La piel sería sintética, hecha de telas recicladas con uniones y costuras, y con un acabado tipo látex elaborado con cola fría. Bajo la piel irían mecanismos articulados con servomotores que la empujan desde dentro.\n\nLa obra responde con movimiento mecánico, luz roja y sonido gutural, en una secuencia de cuatro estados. En reposo se mueve lento, al acercarse alguien la luz sube y aparece el sonido, al contacto todo se acelera y después vuelve gradualmente al reposo.\n\nEl sistema usa un sensor ultrasónico para la distancia, sensores de luz LDR, una placa ESP32 y un sintetizador virtual que recibe MIDI. El movimiento se controlaría con Arduino UNO o con la propia ESP32.\n\nQuedan abiertas varias decisiones, como distinguir el contacto físico del simple acercamiento, cuántos servomotores usar y cómo alimentarlos, el rango de detección, la calibración de las LDR, el comportamiento con varias personas, el lugar de exhibición, el presupuesto y el calendario."
       }
     ]
   },
@@ -630,7 +630,7 @@
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Se muestra el primer prototipo de presentación, con el primer nombre elegido para el proyecto: MOORD.\n\nSe presentan cuatro láminas en formato tabloide, que son la ficha del proyecto. También son un prototipo: quedan sin terminar, porque para completarlas falta avanzar más en el proyecto."
+        "contenido": "Se muestra el primer prototipo de presentación, con el primer nombre elegido para el proyecto, MOORD.\n\nTambién se presentan cuatro láminas en formato tabloide, que son la ficha del proyecto y que a la vez son un prototipo. Quedan sin terminar, porque para completarlas falta avanzar más en el proyecto."
       },
       {
         "tipo": "enlace",
@@ -688,7 +688,7 @@
         "poster": "2026-11-27/estructura.jpg",
         "ancho": 478,
         "alto": 850,
-        "alt": "Video: estructura cubierta con tela color piel",
+        "alt": "Video de la estructura cubierta con tela color piel",
         "leyenda": "Avance del día."
       }
     ]
@@ -714,7 +714,7 @@
       },
       {
         "tipo": "texto",
-        "contenido": "Código para ESP32: la tira de luces LED recorre colores de piel y carne, con un latido. Con un cuerpo cerca, medido por el sensor de distancia HC-SR04, el color se mueve más rápido, brilla más y el latido sube de 40 a 150 pulsaciones por minuto. Tres LDR funcionan como teclas: cada una dispara su propia nota MIDI.\n\nPaleta de la tira: sangre oscura, rojo carne, rosa salmón, beige durazno, beige, beige claro cálido y piel rosada."
+        "contenido": "El código para la ESP32 hace que la tira de luces LED recorra colores de piel y carne, con un latido. Cuando hay un cuerpo cerca, medido por el sensor de distancia HC-SR04, el color se mueve más rápido, brilla más y el latido sube de 40 a 150 pulsaciones por minuto. Tres LDR funcionan como teclas, y cada una dispara su propia nota MIDI.\n\nLa paleta de la tira incluye sangre oscura, rojo carne, rosa salmón, beige durazno, beige, beige claro cálido y piel rosada."
       }
     ]
   },
@@ -725,7 +725,7 @@
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Presentación en clase de un PPT más avanzado, todavía con el nombre MOORD. Los profesores comentan que el nombre ha cambiado varias veces y aún no está del todo definido.\n\nEse mismo día se avanza con el prototipo: se agregan las luces y se comprueba que funcione toda la parte electrónica. También se avanza en las láminas.\n\nAl terminar la clase se decide el nombre LATENCIA.\n\nQué: es una instalación artística e interactiva que presenta una máquina que intenta imitar a un organismo. Mediante luces, sonidos y movimientos, reacciona ante la presencia de las personas, simulando comportamientos que asociamos con la vida.\n\nPor qué: la obra busca cuestionar los límites entre lo orgánico y lo artificial, explorando cómo la tecnología puede imitar características de la vida y generar una percepción de ella."
+        "contenido": "Se presenta en clase un PPT más avanzado, todavía con el nombre MOORD. Los profesores comentan que el nombre ha cambiado varias veces y que aún no está del todo definido.\n\nEse mismo día se avanza con el prototipo, se agregan las luces y se comprueba que funcione toda la parte electrónica. También se avanza en las láminas.\n\nAl terminar la clase se decide el nombre LATENCIA.\n\nLATENCIA es una instalación artística e interactiva que presenta una máquina que intenta imitar a un organismo. Mediante luces, sonidos y movimientos, reacciona ante la presencia de las personas y simula comportamientos que asociamos con la vida.\n\nLa obra busca cuestionar los límites entre lo orgánico y lo artificial, explorando cómo la tecnología puede imitar características de la vida y generar una percepción de ella."
       },
       {
         "tipo": "imagen",
@@ -841,7 +841,7 @@
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Jornada de avance: se ubican varias telas sobre la estructura y se cosen algunas que faltaban. La pieza se cuelga en el lugar elegido y queda colgada."
+        "contenido": "Es una jornada de avance. Se ubican varias telas sobre la estructura y se cosen algunas que faltaban. La pieza se cuelga en el lugar elegido y queda colgada."
       }
     ]
   },
@@ -852,7 +852,7 @@
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Revisión de la pieza: se prueba con más telas y se empiezan a coser algunas. Compra de tela elástica y de vellón rojo, para ver cómo queda.\n\nSe informa que la pieza no puede quedar en el lugar donde se colgó el día anterior."
+        "contenido": "Se revisa la pieza, se prueba con más telas y se empiezan a coser algunas. Se compra tela elástica y vellón rojo para ver cómo queda.\n\nAdemás, se informa que la pieza no puede quedar en el lugar donde se colgó el día anterior."
       },
       {
         "tipo": "galeria",
@@ -927,7 +927,7 @@
         "poster": "2026-12-02/detalle.jpg",
         "ancho": 576,
         "alto": 1024,
-        "alt": "Video: detalle de las telas rojas y burdeos",
+        "alt": "Video del detalle de las telas rojas y burdeos",
         "leyenda": "Detalle de las telas."
       }
     ]
@@ -939,7 +939,7 @@
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Presentación en clase de un PPT mucho más avanzado, que les gusta mucho a los profesores. Los profesores dan recomendaciones para ajustar algunos puntos.\n\nSe decide cambiar el orden de las telas, que se veían desordenadas, para darles intención: se retiran todas las que estaban puestas y se vuelven a ubicar después de comprar más telas, en especial de panties, por el efecto que crean.\n\nSe redistribuyen las tareas para avanzar más rápido en el tiempo que queda."
+        "contenido": "Se presenta en clase un PPT mucho más avanzado, que les gusta mucho a los profesores. Ellos dan algunas recomendaciones para ajustar ciertos puntos.\n\nSe decide cambiar el orden de las telas, que se veían desordenadas, para darles intención. Se retiran todas las que estaban puestas y se vuelven a ubicar después de comprar más telas, en especial de panties por el efecto que crean.\n\nTambién se redistribuyen las tareas para avanzar más rápido en el tiempo que queda."
       },
       {
         "tipo": "galeria",
@@ -1011,7 +1011,7 @@
       },
       {
         "tipo": "texto",
-        "contenido": "Cambios en la pieza: cortar el fierro saliente; ubicar todos los servos en una parte y ponerles hilo; poner malla de piel en la abertura y hacerla evidente; pintar el interior; quemar las terminaciones de la tela y el satín; elegir el sector de cada tela; hacer tubos de lana; comprar cables gruesos; agregar profundidad a las telas con pintura.\n\nVideo: grotesco, carnicería, incómodo, ruidos fuertes, imágenes distorsionadas, gente caminando, sangre, trauma. Para la salida al matadero: foto del techo y ángulos diversos.\n\nEn el matadero solo un puesto permitió grabar.\n\nSe entregan los prototipos de video. Se decide no usarlos, porque no representan la visión artística del proyecto."
+        "contenido": "Entre los cambios para la pieza están cortar el fierro saliente, ubicar todos los servos en una parte y ponerles hilo, poner malla de piel en la abertura y hacerla evidente, pintar el interior, quemar las terminaciones de la tela y del satín, elegir el sector de cada tela, hacer tubos de lana, comprar cables gruesos y agregar profundidad a las telas con pintura.\n\nPara el video se buscan sensaciones como lo grotesco, la carnicería, lo incómodo, los ruidos fuertes, las imágenes distorsionadas, la gente caminando, la sangre y el trauma. Para la salida al matadero se piden una foto del techo y ángulos diversos. En el matadero solo un puesto permitió grabar.\n\nSe entregan los prototipos de video y se decide no usarlos, porque no representan la visión artística del proyecto."
       },
       {
         "tipo": "video",
@@ -1048,7 +1048,7 @@
         "poster": "2026-12-04/pintura.jpg",
         "ancho": 848,
         "alto": 474,
-        "alt": "Video: tela pintada sobre la estructura",
+        "alt": "Video de la tela pintada sobre la estructura",
         "leyenda": "Pintura sobre la tela."
       },
       {
@@ -1059,35 +1059,35 @@
             "miniatura": "2026-12-04/ref-1-m.jpg",
             "ancho": 738,
             "alto": 1600,
-            "alt": "Referencia: prenda de tela traslúcida con textura de piel"
+            "alt": "Referencia de una prenda de tela traslúcida con textura de piel"
           },
           {
             "archivo": "2026-12-04/ref-2.jpg",
             "miniatura": "2026-12-04/ref-2-m.jpg",
             "ancho": 738,
             "alto": 1600,
-            "alt": "Referencia: instalación de hilos rojos que recubren una sala"
+            "alt": "Referencia de una instalación de hilos rojos que recubren una sala"
           },
           {
             "archivo": "2026-12-04/ref-3.jpg",
             "miniatura": "2026-12-04/ref-3-m.jpg",
             "ancho": 738,
             "alto": 1600,
-            "alt": "Referencia: tejido oxidado de tonos amarillos y café"
+            "alt": "Referencia de un tejido oxidado de tonos amarillos y café"
           },
           {
             "archivo": "2026-12-04/ref-4.jpg",
             "miniatura": "2026-12-04/ref-4-m.jpg",
             "ancho": 738,
             "alto": 1600,
-            "alt": "Referencia: pasillo recubierto de material rojizo"
+            "alt": "Referencia de un pasillo recubierto de material rojizo"
           },
           {
             "archivo": "2026-12-04/ref-5.jpg",
             "miniatura": "2026-12-04/ref-5-m.jpg",
             "ancho": 738,
             "alto": 1600,
-            "alt": "Referencia: mancha de color burdeos y rosa sobre papel"
+            "alt": "Referencia de una mancha de color burdeos y rosa sobre papel"
           }
         ],
         "leyenda": "Imágenes de referencia guardadas ese día."
