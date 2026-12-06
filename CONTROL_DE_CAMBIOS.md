@@ -23,3 +23,11 @@
 - Archivos: `datos/registros.json`, `medios/`, `js/componentes/bloques.js`, `js/componentes/registro.js`, `js/servicios/registros.js`, `css/componentes/medios.css`, `index.html`, `404.html`, `README.md`, `ARQUITECTURA.md`.
 - Comprobación: `node --check` en los módulos; revisión de interfaz en 390, 768 y 1280 px, 0 fallas.
 - Cómo revertir: `git revert` de este registro.
+
+## 2026-12-06 · v3.1 · Foto del prototipo al 2 de noviembre
+
+- Qué cambió: la foto del prototipo pequeño pasa del registro del 3 de diciembre al del 2 de noviembre, con leyenda.
+- Por qué: es uno de los prototipos entregados el 2 de noviembre y quedó como referencia inicial.
+- Archivos: `datos/registros.json`, `medios/2026-11-02/prototipo.jpg`.
+- Comprobación: revisión de interfaz en 390, 768 y 1280 px.
+- Cómo revertir: `git revert` de este registro.

@@ -193,6 +193,14 @@
         "alt": "Croquis del prototipo con notas en rojo y negro"
       },
       {
+        "tipo": "imagen",
+        "archivo": "2026-11-02/prototipo.jpg",
+        "ancho": 1200,
+        "alto": 1600,
+        "alt": "Prototipo pequeño de telas rojas colgado de un alambre",
+        "leyenda": "Otro de los prototipos entregados ese día. Quedó como referencia inicial para el trabajo."
+      },
+      {
         "tipo": "texto",
         "contenido": "En la reunión de la noche se decide trabajar con biomaterial y una estructura más orgánica, centrada en el movimiento, que es lo común a todos los prototipos.\n\nPendientes para la clase siguiente: referentes y bibliografía, biomateriales, prototipado y croquis."
       }
@@ -677,13 +685,6 @@
             "ancho": 1280,
             "alto": 960,
             "alt": "La pieza sobre una mesa, junto a las telas"
-          },
-          {
-            "archivo": "2026-12-03/maqueta.jpg",
-            "miniatura": "2026-12-03/maqueta-m.jpg",
-            "ancho": 1200,
-            "alto": 1600,
-            "alt": "Maqueta pequeña de la pieza colgada de un alambre"
           }
         ]
       },
