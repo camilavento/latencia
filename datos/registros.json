@@ -1101,7 +1101,15 @@
     "bloques": [
       {
         "tipo": "texto",
-        "contenido": "Jornada de montaje. A los cables colocados en los días anteriores se suman cables azules de 5 mm."
+        "contenido": "Se cose, se pinta y se agregan cables azules de 5 mm, que se suman a los cables colocados antes."
+      },
+      {
+        "tipo": "imagen",
+        "archivo": "2026-12-05/cables-azules.jpg",
+        "ancho": 770,
+        "alto": 1220,
+        "alt": "Rollo de cable azul sobre una mesa de trabajo",
+        "leyenda": "Cables azules de 5 mm."
       }
     ]
   }

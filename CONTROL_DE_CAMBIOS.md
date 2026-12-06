@@ -98,3 +98,11 @@
 - Archivos: `datos/registros.json`, `medios/2026-11-02/`.
 - Comprobación: revisión de interfaz en 390, 768 y 1280 px, 0 fallas; ninguna imagen rota en el navegador.
 - Cómo revertir: `git revert` de este registro.
+
+## 2026-12-06 · v4.8 · Registro del 5 de diciembre
+
+- Qué cambió: el texto del 5 de diciembre pasa de "Jornada de montaje..." a "Se cose, se pinta y se agregan cables azules de 5 mm, que se suman a los cables colocados antes." Foto de los cables azules, recortada para dejar solo el cable.
+- Por qué: ese día se cosió, se pintó y se agregaron cables azules.
+- Archivos: `datos/registros.json`, `medios/2026-12-05/cables-azules.jpg`.
+- Comprobación: revisión de interfaz en 390, 768 y 1280 px.
+- Cómo revertir: `git revert` de este registro.
