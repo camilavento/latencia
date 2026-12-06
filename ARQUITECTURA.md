@@ -29,6 +29,7 @@ flowchart LR
 | `js/componentes/bloques.js` | Bloques de texto, imagen, video y audio | `crearBloque(bloque)` | `dom` |
 | `js/componentes/estado.js` | Estados cargando, vacío y error | `render(contenedor, nombre)` | `dom` |
 | `js/utilidades/` | Fechas en español y creación de elementos | funciones puras | — |
+| `img/` | Textura de la cabecera | — | — |
 | `css/tokens.css` | Colores, tipografía y espacios | variables | — |
 | `css/componentes/` | Un archivo por componente | — | `tokens.css` |
 | `datos/` | Registros (`registros.json`) | — | — |

@@ -11,30 +11,32 @@
 }
 
 .registro__fecha {
-  font-family: var(--serif);
   font-size: var(--t-fecha);
   line-height: 1.35;
-  color: var(--acento);
+}
+
+.registro__fecha time {
+  display: inline-block;
+  padding: 4px 10px;
+  background: var(--banda);
+  font-weight: 700;
 }
 
 .registro__dia,
 .registro__tipos {
   display: block;
-  margin-top: 4px;
-  font-family: var(--sans);
+  margin-top: var(--e-1);
   font-size: var(--t-chico);
   color: var(--texto-suave);
 }
 
-.registro__tipos {
-  margin-top: var(--e-2);
-}
-
 .registro__titulo {
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: var(--t-registro);
   font-weight: 400;
-  line-height: 1.2;
+  line-height: 1.15;
+  text-transform: uppercase;
+  color: var(--titulo);
   text-wrap: balance;
 }
 
@@ -45,7 +47,6 @@
 
 .registro__titulo a:hover {
   color: var(--acento);
-  text-decoration: underline;
 }
 
 .registro__cuerpo > * + * {
@@ -63,23 +64,18 @@
     padding-block: var(--e-4);
   }
 
+  .registro__meta {
+    display: block;
+    margin-top: var(--e-1);
+  }
+
   .registro__dia,
   .registro__tipos {
     display: inline;
     margin-top: 0;
   }
 
-  .registro__dia::before,
   .registro__tipos::before {
     content: " · ";
-  }
-
-  .registro__meta {
-    display: block;
-    margin-top: 4px;
-  }
-
-  .registro__meta > :first-child::before {
-    content: none;
   }
 }

@@ -4,10 +4,12 @@
 }
 
 .estado__titulo {
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: var(--t-registro);
   font-weight: 400;
-  line-height: 1.2;
+  line-height: 1.15;
+  text-transform: uppercase;
+  color: var(--titulo);
 }
 
 .estado__texto {
@@ -19,21 +21,22 @@
   margin-top: var(--e-3);
   min-height: 44px;
   padding: 0 var(--e-3);
-  border: 1px solid var(--oro);
+  border: 1px solid var(--vino);
   border-radius: var(--radio);
-  background: transparent;
-  color: var(--texto);
+  background: var(--vino);
+  color: var(--crema);
   font: inherit;
+  font-weight: 700;
   cursor: pointer;
 }
 
 .estado__boton:hover {
-  background: var(--oro);
-  color: var(--negro);
+  border-color: var(--rojo);
+  background: var(--rojo);
 }
 
 .estado__boton:focus-visible {
   outline: none;
-  border-color: var(--acento);
-  background: rgb(255 180 106 / 0.16);
+  border-color: var(--rojo);
+  background: var(--rojo);
 }
