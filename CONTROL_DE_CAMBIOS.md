@@ -130,3 +130,11 @@
 - Archivos: `datos/registros.json`.
 - Comprobación: el resto de los registros no cambió (el cambio son 15 líneas quitadas).
 - Cómo revertir: `git revert` de este registro.
+
+## 2026-12-06 · v4.12 · Publicación en GitHub
+
+- Qué cambió: repositorio público `alicevento/latencia`, GitHub Pages desde `main` y colaboradora invitada. El autor de las versiones pasa a un correo anónimo de GitHub.
+- Por qué: se pidió subir la bitácora a GitHub e invitar a la colaboradora.
+- Archivos: sin cambios en el sitio.
+- Comprobación: la página publicada carga con 25 registros y sin imágenes rotas.
+- Cómo revertir: volver el repositorio a privado o borrarlo desde GitHub; las versiones locales se conservan.
